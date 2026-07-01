@@ -1,0 +1,2668 @@
+{
+    "total_documents_available": 250,
+    "total_documents_analyzed": 179,
+    "skipped_irrelevant_documents": 71,
+    "sentiment_counts": {
+        "Neutral": 70,
+        "Positive": 76,
+        "Negative": 33
+    },
+    "source_summary": [
+        {
+            "source": "News RSS",
+            "document_count": 148,
+            "average_sentiment_score": 0.089,
+            "average_sentiment": "Positive"
+        },
+        {
+            "source": "Company Press Release",
+            "document_count": 18,
+            "average_sentiment_score": 0.566,
+            "average_sentiment": "Positive"
+        },
+        {
+            "source": "Industry RSS",
+            "document_count": 13,
+            "average_sentiment_score": 0.358,
+            "average_sentiment": "Positive"
+        }
+    ],
+    "sentiment_trends": [
+        {
+            "date": "2025-08-26",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2025-09-16",
+            "document_count": 1,
+            "average_sentiment_score": 0.968,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-09-22",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2025-10-13",
+            "document_count": 1,
+            "average_sentiment_score": 0.813,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-10-15",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2025-10-28",
+            "document_count": 1,
+            "average_sentiment_score": 0.649,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-10-29",
+            "document_count": 1,
+            "average_sentiment_score": 0.572,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-10-30",
+            "document_count": 1,
+            "average_sentiment_score": 0.778,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-11-03",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2025-11-08",
+            "document_count": 1,
+            "average_sentiment_score": 0.813,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-11-17",
+            "document_count": 1,
+            "average_sentiment_score": 0.935,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-11-25",
+            "document_count": 1,
+            "average_sentiment_score": 0.851,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-12-04",
+            "document_count": 1,
+            "average_sentiment_score": 0.944,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2025-12-10",
+            "document_count": 2,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2025-12-15",
+            "document_count": 1,
+            "average_sentiment_score": 0.572,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-01-05",
+            "document_count": 4,
+            "average_sentiment_score": 0.22,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-01-06",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-01-14",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-02-03",
+            "document_count": 1,
+            "average_sentiment_score": -0.796,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-02-06",
+            "document_count": 1,
+            "average_sentiment_score": 0.572,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-02-07",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-02-17",
+            "document_count": 3,
+            "average_sentiment_score": 0.099,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-02-19",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-02-24",
+            "document_count": 2,
+            "average_sentiment_score": -0.324,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-02-25",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-02-26",
+            "document_count": 1,
+            "average_sentiment_score": 0.956,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-02-27",
+            "document_count": 1,
+            "average_sentiment_score": -0.153,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-03-10",
+            "document_count": 1,
+            "average_sentiment_score": 0.527,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-03-12",
+            "document_count": 1,
+            "average_sentiment_score": 0.71,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-03-15",
+            "document_count": 1,
+            "average_sentiment_score": 0.71,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-03-16",
+            "document_count": 5,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-03-17",
+            "document_count": 5,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-03-18",
+            "document_count": 1,
+            "average_sentiment_score": 0.813,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-03-19",
+            "document_count": 2,
+            "average_sentiment_score": -0.44,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-03-20",
+            "document_count": 2,
+            "average_sentiment_score": -0.459,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-03-25",
+            "document_count": 1,
+            "average_sentiment_score": 0.758,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-03-26",
+            "document_count": 1,
+            "average_sentiment_score": -0.852,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-04-02",
+            "document_count": 1,
+            "average_sentiment_score": 0.296,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-04-09",
+            "document_count": 4,
+            "average_sentiment_score": 0.034,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-04-10",
+            "document_count": 1,
+            "average_sentiment_score": -0.84,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-04-12",
+            "document_count": 1,
+            "average_sentiment_score": -0.941,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-04-15",
+            "document_count": 1,
+            "average_sentiment_score": -0.809,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-04-18",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-04-20",
+            "document_count": 3,
+            "average_sentiment_score": 0.328,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-04-22",
+            "document_count": 3,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-04-23",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-04-25",
+            "document_count": 1,
+            "average_sentiment_score": -0.958,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-04-29",
+            "document_count": 1,
+            "average_sentiment_score": 0.563,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-04-30",
+            "document_count": 4,
+            "average_sentiment_score": -0.029,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-05-06",
+            "document_count": 1,
+            "average_sentiment_score": -0.881,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-05-07",
+            "document_count": 2,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-05-08",
+            "document_count": 1,
+            "average_sentiment_score": -0.649,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-05-09",
+            "document_count": 1,
+            "average_sentiment_score": 0.853,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-05-10",
+            "document_count": 2,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-05-12",
+            "document_count": 2,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-05-14",
+            "document_count": 3,
+            "average_sentiment_score": 0.511,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-05-15",
+            "document_count": 1,
+            "average_sentiment_score": 0.527,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-05-18",
+            "document_count": 1,
+            "average_sentiment_score": 0.361,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-05-20",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-05-21",
+            "document_count": 4,
+            "average_sentiment_score": 0.314,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-05-26",
+            "document_count": 2,
+            "average_sentiment_score": -0.444,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-05-28",
+            "document_count": 1,
+            "average_sentiment_score": -0.914,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-05-30",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-01",
+            "document_count": 10,
+            "average_sentiment_score": 0.083,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-06-02",
+            "document_count": 5,
+            "average_sentiment_score": 0.438,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-06-03",
+            "document_count": 5,
+            "average_sentiment_score": -0.044,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-04",
+            "document_count": 3,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-05",
+            "document_count": 2,
+            "average_sentiment_score": -0.414,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-06-07",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-08",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-10",
+            "document_count": 1,
+            "average_sentiment_score": -0.863,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-06-12",
+            "document_count": 1,
+            "average_sentiment_score": 0.382,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-06-13",
+            "document_count": 1,
+            "average_sentiment_score": 0.0,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-16",
+            "document_count": 4,
+            "average_sentiment_score": 0.47,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-06-17",
+            "document_count": 3,
+            "average_sentiment_score": 0.008,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-18",
+            "document_count": 8,
+            "average_sentiment_score": 0.628,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-06-19",
+            "document_count": 3,
+            "average_sentiment_score": -0.123,
+            "average_sentiment": "Negative"
+        },
+        {
+            "date": "2026-06-20",
+            "document_count": 4,
+            "average_sentiment_score": 0.018,
+            "average_sentiment": "Neutral"
+        },
+        {
+            "date": "2026-06-21",
+            "document_count": 2,
+            "average_sentiment_score": 0.867,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-06-22",
+            "document_count": 23,
+            "average_sentiment_score": 0.335,
+            "average_sentiment": "Positive"
+        },
+        {
+            "date": "2026-06-23",
+            "document_count": 3,
+            "average_sentiment_score": 0.366,
+            "average_sentiment": "Positive"
+        }
+    ],
+    "documents": [
+        {
+            "title": "Google Is Using Nvidia’s Playbook to Build a Rival AI Chip Business - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmFaN3pTeVAxSml4aXpYZlZMdi1tTGtkU3JncjZUR2h2a196eklrVWt1cklqTkh2bWh2VmNMZlgtTTlmZFFqS05rMlF1WG1mYnA4eVg3SGJDQWlDNVdnRDhQZ3dtd3FCMlZPckExSUVKRS1XU1JoQ1Awc3lxYkJkYkZodmJwM1NlcTJONnRHWjF3NmpBM2RFRUs5UkVROGdpd1hac2VR?oc=5",
+            "published_date": "Fri, 19 Jun 2026 01:09:00 GMT",
+            "date": "2026-06-19",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon CEO Jassy says company could sell AI chips, raising stakes for Nvidia, AMD - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmVKcEt2ckFoNzZLdXVYT1BiRnVrVjd3V3hwR3ZmcmdJVWp5bzdwNmNXU3Zra28ycm52UVZUX2dvRGtpNVlnVUVSX2VZalVxZnJlQl90OWU4aFhpaGxlMklFOElxUGZoVk9VMWsxZjhNMDNXWlp5bXFyNnF1Vm9wYnlvalZ4MWVjZi03NzYtX1h6eFBFR1Fua0lTQU5raVVKYVEzLV9SbnB3ZWprTXdRNVR0eVJvUDhEUExQUUVVS294QWs?oc=5",
+            "published_date": "Thu, 18 Jun 2026 16:43:34 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.4767,
+            "positive_score": 0.098,
+            "neutral_score": 0.902,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon hopes to challenge Nvidia more directly by selling its AI chips - TechCrunch",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzZoSDM3a1Q1QVlyNzN4YWFrX3Z0V0JTTlFSaTRpdVdFVHhnVU5xaXNudURJRG51Q0drbVlvNkNFTnM0R3BsR0xVZEw3WkRzMW1pcjNlTTQ2WGdVblhMYzNMeGNITnA0ZFNoTEs5RS1HZDFBTXJvZWVTeVZTajZ0MGRuSXhNN2N5bm5qcUM2UC0zU1RTQ0NhR2RfUXNrSjVoSFJGTWtGTk8?oc=5",
+            "published_date": "Thu, 18 Jun 2026 18:22:13 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9081,
+            "positive_score": 0.352,
+            "neutral_score": 0.648,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Ball game’s over—the US is out of the AI chip market in China - Brookings",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOHdoMzA3Y2hoYm1lcVQ5OUhVWHpCd1FPaFdvc3ZfSzRrajc2RzFmaVRPYnhOSWJQTFpvZFg3THVhZHRiLUt0Tm52QlhYbTFKNTVpaGlCTnVwV2pDM3htbVV4cTIzYWh1WnZNU044a1dtZmlTWkNKa0xmNmhWZkpSVjQzUzJfS01LbnZuRnhXRldKaXVfUFRqck9QZXg?oc=5",
+            "published_date": "Wed, 17 Jun 2026 20:48:50 GMT",
+            "date": "2026-06-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon weighs direct sales of AI chips in challenge to Nvidia’s dominance - Baton Rouge Business Report",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVIzQ1A5eUN2NDZ1eXNLS3B4dmJBYmpLNHdteVAzQllSM1NHajFsV2lUa09zNzhQVG41eklVUWVpdzEzYnJRbFgzQm1ILXFoSTUwcmQyZUhLa0YtR2RIX3d1a21zRjFxNXg4cjhqWnM5TXdrZkdLaXNWaGpQbnMyWmpSakVtTm8xLUlReG1lV0NXeUx5SjNNX1pKSWhodmFVRXN4VlFVQmVkSTlRY3c4NtIBuAFBVV95cUxQUUxWZ0JnRE1IOUJLZGtGWjdUdmYzSlVNX0FVOTV2OER6WDRoX1VKV0k4cFZPZ0FrV0xqLXhFNk5yYlczX0ZXMTNwLURrVHc1Q3RONE42Wl9zeGhwZ2NxSVViTi1kV0o2NmlQNnU0c3F6UEFQRVR1Si13eHM5TXBDaGlRMkxUTkRjZU4xMDN1WTBVaklaQS1LN01SUzJOMUhwT0ZwV0dkQ0tDbjN5YXJiTV9GeDdvRDNk?oc=5",
+            "published_date": "Thu, 18 Jun 2026 19:31:26 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8126,
+            "positive_score": 0.26,
+            "neutral_score": 0.74,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon Stock: Can Selling AI Chips Turn Shares Around? - Barron's",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdURQRGNFZ3dsaExDNXhJOWx4OXVJUkpieXV5d19TNGdXQ0FnclhHckVEUnE1cXFhS0R0Nk1GbHRoWjdzSzlkd1VOTnJGbkFIbFBNR3VndGZ6aTZpQVhHREF6UWxfcjV0TXg1cGpwaWlubW5yTWVadmNrZWs4ZW5uakxaeGhHR1Vh?oc=5",
+            "published_date": "Thu, 18 Jun 2026 22:23:00 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8496,
+            "positive_score": 0.32,
+            "neutral_score": 0.68,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon May Start Selling Its Custom AI Chips to Outside Companies. Should Nvidia Investors Be Worried? - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUW9nRTRJZVZHbDdLR0JGUFlkdXFEVkJIOVNOWHNyNWZBNXZSb3hYWUFqWjFBR2hMVDRvZVJnSE5SMVRYd0VuR05lS1Z1bU1oX0gxdnJpanF4SEVLa09fTUxraXRlVEI1U0pSaDAzSlBsZTNacEQ4WXVoS3dPYzh3SU83enZUR2hJdUNrWWEyOXZjTUFHblcwUA?oc=5",
+            "published_date": "Fri, 19 Jun 2026 01:33:00 GMT",
+            "date": "2026-06-19",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8943,
+            "positive_score": 0.072,
+            "neutral_score": 0.705,
+            "negative_score": 0.223
+        },
+        {
+            "title": "Chipmakers Renew Nerdy Performance Tussle That Nvidia’s Dominance Had Quashed - Bloomberg",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdktrN19pWnkwc1RRU0hfcUJEWUlxNzdNV2EtdlJ6VVFTeDlhVUhIRjViNHVlSHhLRjNhLTNQdDhkY0pKQWVELVZ0WWZtTGxGZ3hZeG9PZTFZNmdKUDdxYWIxSnRPdjNzQmx4a2UxU3UyODV2b1pFV1JRekVHcktVenFkUDdzaFpxMjNFSmdSQ2N5YnZVTDdjcXFUczRBS05UXzJ0bW9aXy1OX3oxMnk3cmxXRGhReWp2YUROVm1FeUtaZ0NtbWxiMm90MA?oc=5",
+            "published_date": "Sat, 20 Jun 2026 09:17:08 GMT",
+            "date": "2026-06-20",
+            "sentiment": "Positive",
+            "sentiment_score": 0.4215,
+            "positive_score": 0.142,
+            "neutral_score": 0.763,
+            "negative_score": 0.095
+        },
+        {
+            "title": "It’s Not Just Nvidia. The A.I. Boom Has Ignited Asia’s Chip Companies. - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONURodERCMFljMjMta0c1RFBGOUthaTEzQTZSQnNZLW1fUDA3dnRsQXhXdlpMTElweWZwQnl3MmVEcUNmajhLdHR5endwa3NLcW0ydmJOdThNdmEwOXM1TC1NY2pZTngwUVUxYUNQRU5relZIeTBkQlVpN3FZV2o2SFJvbTA?oc=5",
+            "published_date": "Tue, 16 Jun 2026 09:00:52 GMT",
+            "date": "2026-06-16",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia’s Worst Nightmare? Amazon Just Dropped A $50 Billion AI Chip Bombshell! - Gadget Review",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0Jfb2lJemFGREhDOWFzMHFRUHFsLWZXNFpxMmVsMEJ3YnMtRnN1MEQyeFZlTk9DbW5veU5ha3lXWnZIc1FvY2czVWpYRmRyYm9lSWV6WHh1RWZuSXZMWnVndjkxNmRERXp5UDBaaC02VnRLc1gxMlZjdU1uWk9rSEo0SVR0djVvTzU4M2FkaVlrS0tVNkctV3prOGMtS2E4VmNkZHF3?oc=5",
+            "published_date": "Mon, 22 Jun 2026 16:44:06 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Negative",
+            "sentiment_score": -0.9121,
+            "positive_score": 0.09,
+            "neutral_score": 0.669,
+            "negative_score": 0.241
+        },
+        {
+            "title": "Google is spending billions to turn its TPU chips into a real challenger to Nvidia - TechSpot",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYVlfVDJpcVZjeGNiTC16dTMzV2JVLUhHeUQxRHctYl9jUTMxd3kwb3M4OWZ4QjhQX0p3YWFQcmJBbFN0NkVqWmttSXBHUnV4UTN6RVlZbzJOelVKMnY0VjFQTDlISTFEeTZtMFpWbnl1MC1fWG9zczR3WW9nWDJpY0I5U1hqb0RJeDNCUTVSOXBLWHB0TkJOTTJ5WW9EZw?oc=5",
+            "published_date": "Mon, 22 Jun 2026 11:15:00 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.3612,
+            "positive_score": 0.087,
+            "neutral_score": 0.913,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon Trainium Chips Take Aim at Nvidia - Memeburn",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByRm4xLXNZUGt6dUJveWtVNEZHOFNVdGY3V0g2MGNwM1Yxci0wSVpmWnZQdUI3NjhEMVhoSmlZMUplYzhEaUVuRndxT1ZKLXY3Nll0eWN3OFVlTFR0M1VkRmxsMnM4cjV4YXZnSTJWOA?oc=5",
+            "published_date": "Sat, 20 Jun 2026 17:18:54 GMT",
+            "date": "2026-06-20",
+            "sentiment": "Positive",
+            "sentiment_score": 0.4767,
+            "positive_score": 0.181,
+            "neutral_score": 0.819,
+            "negative_score": 0.0
+        },
+        {
+            "title": "US takes step to halt Nvidia AI chip shipments to Chinese firms outside China - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbURTRGdXd0FJdXdDeHdxbHFpdWdiSUZ4eG0tZ1E1UmVOSHpZbnpiNEhweC1HclNuZkt1bmd2RVowVnRvZnliTjktcGNkb3JENmRXTVJqN3lXTWNnWE5zWjV4R0dqU050Z2p2ZnJxb1N1ZTlhci0tUndRbFNPdVctOVFNM2pWcUtNZExrSFV6cjhhV2VLSGtQWTRLbTNxZjdtNFJjVTQzS0YtOXNFQWllVUJrS2dGSkxpTG4w?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Warren invites Nvidia CEO Jensen Huang to Senate hearing on China AI chip sales - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkNtRE9mbFptRFZIVV9rYXRuTW5jbFFpMmRZRlpSNEthLVFuRGhfSl9WYUptT3ZDMjQ2RmFqb1RPcjZnd3ZQZlhVRzJvbFpyVWJicE52S3dHd2d3RnR1NDVkU3dybmxab0hXcThndHYwbXQ2b1l3RlAyYmFYbThoNzUza2s1OXJkQklSYllxQmpQYjlucXVLTkY1THE4d9IBowFBVV95cUxPbVFYSnBzS0hzc1Bkck1FbFl4X3F4QURobVMzZHVSSXpuRV9pTmEzb0ZqalJKMmxVdjhMa1ZRZDMySHhiSUZOU0JpWDR3bFhmbDNMTHFEcldkWlF1WS14blFEbjdLSmZrSVFqeE9aVkpEVUxXdjVyR3RwLW1oUHVWdjN4X1c2RzBhSGtseF9tY1hzRGZES1RxM2pEdGJOME1yTEZV?oc=5",
+            "published_date": "Thu, 04 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-04",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia announces new AI chip for personal computers - BBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGOUR1ZWt4cjBrc2hua05UUThBNFkzRVFyYUZ5NU9uRzFjQjlJWmZBX2ZESk43eUNzSURoN041QUhSWGM4ZXBLRVhKVmV6UXlWcUkyTE9UVUVzdw?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Stock Falls On Concerns Of Backdoor AI Chip Sales To China - Investor's Business Daily",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeVJwd292MU1RQmlaa1dvYWdpeVJVSS1ZOVA4WVpDdmVFSFhVRjBLNUZfTTUyOVJEcjdQT2FzOWJfb0NmTjQyLWF4YzBjUl9xQTZwNkJnUU15a04taWhfcm5sS21vd0wzWl9odmJKcjI3YTBEZzI4MjFVV3NlRVQyLWpmVW0xV0diMTVkUA?oc=5",
+            "published_date": "Fri, 05 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-05",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Custom AI Chips Are Coming for Nvidia's Crown. Here Are 2 Companies Quietly Cashing In. - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLUxuNzg4b1NOekt5YjBIcmRxX2FodzZuY0Z2M3hfNmp6TGVwbFUydHh5cTJSWjFjZVJxQkZoX0VIdlROaFVtekhoZjVJWlh1QW5IdHdRM0F3dGdnd2hmbzl6TDRoZ1ZHLXlPcGtKYVpnaC1RdWp3aTVrTjNPM2R3UkMwYlRaeHdnVGQ3a0dvZ29MNDhpeDhZ?oc=5",
+            "published_date": "Wed, 17 Jun 2026 04:32:00 GMT",
+            "date": "2026-06-17",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8271,
+            "positive_score": 0.0,
+            "neutral_score": 0.859,
+            "negative_score": 0.141
+        },
+        {
+            "title": "Amazon's $50 Billion AI Chip Business: A Significant Threat to Nvidia? - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWdfOVlxYlVsV05kZ21iMzV0Nzh5RmgxLWw4Z0tIS3ZiWUdMMC1QYmZ6ejk1NDl0Uk1PWXF4UFl3RG5NMDkydF9JQUMwRUhrOTV0RldsQXM5YmZoUXBpMXdIb0hQeEtCcDJoQUhjT1FQR2ZyTmtLUHdVZGV0NDBxQTZBSVpDOVF4aUdSS3h4QzNsSjZsc3ROUUhFbw?oc=5",
+            "published_date": "Wed, 15 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-15",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8095,
+            "positive_score": 0.106,
+            "neutral_score": 0.684,
+            "negative_score": 0.21
+        },
+        {
+            "title": "Hidden beneath AI chips, Chinese-made circuit boards raise national security concerns in U.S. - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFR2UGhUQlljYmtFMlJJd2lETUZBZWJkSVd5TTRjZWVNX214cWNvR25nd19DclVscjczTTVGU082NFc0T1V2RjJEMVlvR2NaSUhlNmd3VGhJc0hKbHNTcFZkLWk3Y0hpUFZkSnF0RnduaGVoYkRJNXd6a1dEMUwwV3YwUlVseWdvT0FfTngxdGVzc05NaTU2V2dFREdBSkNqVHBHejN30gGrAUFVX3lxTE9ueTNVOTFQcHkwN24zTmNtUnlBSkZPVXVTd1FCZGlmT2hBUVlEYTBFNmdkTGlGeVRBQUV1bVBQYkg4SjlKX28yNHVMU2lscUd6YloyLTZCNWVTNk5nRnRyVWRBUkxTTmlvU3JSXzgwRExoVWpXTGVZX1llN0w5LUdwakgyTnZkYmJGZGMzMXdXc1ZDbkJEa0c2YmltTEFoZ3llcVg2SG1VNm1qSQ?oc=5",
+            "published_date": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-03",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7351,
+            "positive_score": 0.149,
+            "neutral_score": 0.851,
+            "negative_score": 0.0
+        },
+        {
+            "title": "The Most Important Nvidia Product Isn't a Chip. It's This. - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaUhmR0R5MURJMmtySG5JR0l0S3d1WUx5aXZWc2Jub01JNjVrU3VkVGh4NVhHM0h1RGJ5RnN1NWdURmhFRVJDZ3B3NnJ6RHJYdF9zMmdfTHVFdnJRS0UzdmJMeldTcGVpZmdMaGU0cm12eWt5a2QweGZ5ZUV2R29MYUZvck5Oejd1cFV1dmsyeTFCU1pl?oc=5",
+            "published_date": "Sat, 20 Jun 2026 13:50:00 GMT",
+            "date": "2026-06-20",
+            "sentiment": "Negative",
+            "sentiment_score": -0.5301,
+            "positive_score": 0.126,
+            "neutral_score": 0.7,
+            "negative_score": 0.174
+        },
+        {
+            "title": "Nvidia says it has ‘largely conceded’ China’s AI chip market to Huawei - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWUxVmpJajg3cVRIQ21DTWo5MzB5TFRTbUlZVXV6QjAtMFZtZ1hiTkh2OUtGbW5ETzd3aWl4SjJHQWgtdU83aVo3bjY1Q3pndlVZeExSVU01WUJMMjg0YXJFZlNUZU5sQmVsSmZiS1VGZ0h6M1V6M2lKTWpab1J0V0JsWnJLX19seEExX9IBkgFBVV95cUxOYzJacWhqay0wYTVaUEtENFM4bTY2QWpDYkZRVjVqZl9QOFFMTDJkWm5mTnJaYVhvUzl2TWlUSGVQYkg5Q3NLN1BlaWRnSjVPMVBDVExFczkwbUJQVHQzUXBSRDhSdS10c05ram4xNmQ1Mlc0Um80aWd2SzU4N2tLYUtldDgtY0RHbHVIVk1ldkR1QQ?oc=5",
+            "published_date": "Wed, 20 May 2026 07:00:00 GMT",
+            "date": "2026-05-20",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Dow Jones Top Company Headlines at 3 AM ET: Google Is Using Nvidia's Playbook to Build a Rival AI Chip Business | Why ... - 富途牛牛",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWElSVV92S1dERHQ5X0FYdGdvMjJOVTN3OVJBek1pdDBSQW1iT1pnalM2STA3ZnJJdlhvaV9IYTJZNTZoT2M4TWc0N2dKMzlJT1J4d1pSMUtoOTd5TXlaVVByczZpUHFQWG1FNUdoSmFzS3BCX0pBT1RQZjJVMXRMRnJzaGZWSEJ6N1RQT2QwQ09tU2Ny?oc=5",
+            "published_date": "Fri, 19 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-19",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5267,
+            "positive_score": 0.068,
+            "neutral_score": 0.932,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia's new PC chips represent CEO Huang's bid to win at every layer of AI stack - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmVzdDlDSi1RYTZCRFdfTjhjMDFrRk9FeklYYzJuUERNZ2NTb28yc0t2UnFybVB6bXNDMDQ5OXVLcWU3a1ZOak41LVJRM3h6NGNlQTNabVdlWS1lNXFuam5aa3dKU05XbWdXUUJERmV1R2FreW5xeUJ0OUdCXzIyYjQ2cHJOUjlKbVBGVGRKNXQxZmJrZjBTcjVkWHZ5MDEzUVHSAacBQVVfeXFMTVVVYjZzVTBGQ1lhXzFzSU4tYS1iVEpsVVh3LXBOZlluWS14emtldWlCdnVXLWNwTDBxWjNrdkgtclJKWmlCemVhamNtU2FOUFdLQW5MUUMtSXVWQmdnNzJDMGFub1g2eE14Wi12R1VJVUxKZk5aQVBOZ1BXbDhac0tCeVNxbEhXcnRCeTIwdXFKQVQ5R1pZUjNqZUl0T0huLUN0RmJKT0k?oc=5",
+            "published_date": "Tue, 02 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-02",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9081,
+            "positive_score": 0.186,
+            "neutral_score": 0.814,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Has a Plan to Put Its Chips in Personal Computers - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSERUUl8wUUw4VHhfQ2dyVHBVNEQxeFEzVzVidnJGSXREbi1hVUZvVnFPMTNFRDgzOXJQSkFxcDhPTnJRYWZxQmtXM2VGd3FBRm1pc25TbU1QWUJfaFlFd2ZDR3g2eTRfbGJRZUtLVnhmR2kzUTBJZ29PeWw2ZnJGaHpHcXJNbERodWc?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Chip stocks shakeup: Arm soars, Intel falls as Nvidia and Microsoft announce new AI superchip for Windows PCs - Fast Company",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMG1iYjlhZ21PUVhWLXJRWk54Y1laUTBqTXExa1BuSkRNV1lTeUZuTG1seEpKYzZaYk9ScVo0RHQ0UnpHWTY0enNudTVhYlVvZXc2dzFSSzJkMTcyZ19ibkgxTFJYaWstdUZpSkVRVTlxVFV1ZmhmbHRqVE5Fc1o4a1YyM21wODc5MlUzWjRacklxdWxtS1hnUGNNeVg3MDluZlY4RUs2cXBwZkRZ?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Negative",
+            "sentiment_score": -0.4215,
+            "positive_score": 0.0,
+            "neutral_score": 0.925,
+            "negative_score": 0.075
+        },
+        {
+            "title": "U.S. takes step to halt Nvidia AI chip shipments to Chinese firms outside China - The Japan Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObVU4SzB4N0RBOXFmSVdPWnVubUNVZkRXOWEyV1RmVEl4ZFNYYzkwaVhyX2hWQ2QyTGR4bnVLZElBamJvQ1RFRFc2dS14LWlCY0hnX3E2VFBZTWpvZVZyTWVhSkVrdFFXUWYtVmprZjlpRTA5M2dRZ3RfZE5CbVZJLVFUS043NDNVaWlia19JYmRRUQ?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Chinese Military Sought Nvidia Chips for Years, Report Says - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDF5My1wM3VhT0VTeURaS3VPTTEwaTI2eWloQjlmRERBYURmTVhCcVdDYTd0YWY2TFo4VzdlUXRhM3lKYWRUbm5fcS1UNFRtNXBEczdqVm9udWEyNWxhdDMxUkM1NUdpcjQ0NGh0M19iYWxvdlRmQ19KUjR6QklZVzVaNmQyd1FrUW5oSA?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Cramer backs Nvidia selling AI chips in China — but says the stock can thrive either way - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSnZjYmhTN3ZQbmNYZ0lpQVdsVFZ2Q2JDSi1fSGZhTzhQMkttXzk1blVaLTdvS2NyTjRrTnRmNVZydTk0RmVXR2FQZUJNVHpFU2lmazNFVkRIeGN4a0p3X1VjTXFrTkVFTkk4WVk1T0w0Zm1iYldRLUJsVVNxUV9PZU9ZU2QzME5lY0HSAY8BQVVfeXFMT2R4ZVY4NTZEeUFYbmRSV2FFajZRQUdqZlByWnBLb25EZHpaQjVPVmVNX2lxbFhxaUJsRlRSSmF1TEJNQ2Y0RXZhbFpIZWJrbXNwcTBLZXU3N0lfVnZpVmdCRWowY2pxZk51eUE4aEphalVLVHRVMjFRZmg5MFA0Q3k4Mk5HT2ZYUTZXX3hPMHc?oc=5",
+            "published_date": "Thu, 14 May 2026 07:00:00 GMT",
+            "date": "2026-05-14",
+            "sentiment": "Negative",
+            "sentiment_score": -0.1779,
+            "positive_score": 0.0,
+            "neutral_score": 0.935,
+            "negative_score": 0.065
+        },
+        {
+            "title": "Google draws on Nvidia's model to develop a competitive AI chip business - Bitget",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jUlRwX0R1dkNEMTB3dDhEQkZPZUt4WDh1OTlEQnFvc1V4aHlhZkVzMmRhTzY5N3o0cFFWOUJmdUNTa3JUTkw4TWtaNVVzSkt5NHdJVV9hSU9wT3ZtWUHSAWNBVV95cUxORVNDaW96WTNFc1Y1WVRWRVNhZ0pnZFgxSkJ0ZnBNLW1iSzVXTEgyZGlVcW1BcVh0bEZ0ZW8yakYzeHNKRmFlUTluWmpFR21WODR4UnJuazdfWGJLZ0d6QzU3NjQ?oc=5",
+            "published_date": "Thu, 18 Jun 2026 23:15:09 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.4767,
+            "positive_score": 0.118,
+            "neutral_score": 0.882,
+            "negative_score": 0.0
+        },
+        {
+            "title": "The Evidence Is Piling Up: Nvidia's AI Chip Dominance May Be About to Come to an End - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR29YLVItanpwVGNnNXBBVE40MXR4MU9ENDk3b0d2WXlmWm9TSzBVeGstLXRKSVBudVJzMHZ1VFJQNjV0OXd2anJmTzliUGI5Z2g2TnRaN2J1Mkc0VmZPdEJ1S0hlem14dFhrNEhtODN2d28zM0xXbGgzZHBNR1VYOFMxX1h1VFFIWEpoT1pXdUtmMTBiVDVuMA?oc=5",
+            "published_date": "Fri, 08 May 2026 07:00:00 GMT",
+            "date": "2026-05-08",
+            "sentiment": "Negative",
+            "sentiment_score": -0.6486,
+            "positive_score": 0.077,
+            "neutral_score": 0.799,
+            "negative_score": 0.124
+        },
+        {
+            "title": "Trump Approved a Nvidia Chip for Sale in China. Beijing Doesn’t Want It. - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOHdPOGg5SGlRS3VOelYtdWFTZm1ERmtXaFFraWRTSVdjY3VFMkdWSjUxZzBaRmptODZ5RHpLMVZsSXFxV3hRSUZxYTlBRjFyWlFFMm5mYWx1N05JQjdmSUw1YmJjOFJXWmtSLVdHeV9FNE5ZRkdCUngyWThHX1RyWQ?oc=5",
+            "published_date": "Thu, 21 May 2026 07:00:00 GMT",
+            "date": "2026-05-21",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8519,
+            "positive_score": 0.207,
+            "neutral_score": 0.793,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Silicon Valley CEO Says Nvidia Has One Weakness — and He Plans to Exploit It - 24/7 Wall St.",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLW5CU1JfWTJFX2ptbmYyUHJxQ3ZyWjBTRXlTZ2diSlBZdmxidC13TGx2bU8wYnFXNm5qXzUyRVZJVVlBOXBoVXgxcEhaVHZiWl85cjVkbDBnbW53VktLY2JldUVqYnVUc3dUa3o1TmJsWWRmVlNDQzAzaGQyM0w1eGlsLUcteExwQVJGaXZBdkNxNnRrSnNIWGhuYUFRc29LU0FEVVBqU2Mwc3p6eE9LNjhyS1ZuZzhPd0E?oc=5",
+            "published_date": "Wed, 10 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-10",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8625,
+            "positive_score": 0.0,
+            "neutral_score": 0.799,
+            "negative_score": 0.201
+        },
+        {
+            "title": "Amazon’s $50 Billion Chip Secret: Why It Could Become Nvidia’s Biggest AI Rival - 24/7 Wall St.",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEoxanh1M1BiQzBBVjkxcDNneHREUDJteE96Z3FOU1dkYmxuX3NrWkpvR0lmNlBqSXVmSmNoV2t1WVNGdG55d2c0Z1RpN2pQc1BQdk0xZ3hzMG1aUjZySG51ZWFfam9QVmF1NXZRTDNGSWhtSGg5VTJtVnNNdFFJSm1FUkJISFJsZ2loVmdTTy1nUUkwaWJkYV9iNXhjTG9BOHNPeHBuVHpBelRsY3VBalROaVBGZUlxcmYw?oc=5",
+            "published_date": "Thu, 04 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-04",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia AI chip rivals attract record funding as competition heats up - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeW45eTV5OE53ZnBNbU5tTFNzM1FCb3phNDVVVFR2enhBbHEyMEgyOFZlbDB1cjhWMlk1S2hqNjJvQWg5OWxacGZkNjdQQkltX3NBTEQ1aDJyelBtV2JrNUgybGxNZVU1WXhULW5IbTNMcW9Ud2VCanNwWGpTUGFVRjFMQzVHbGFvZVHSAY8BQVVfeXFMTVMwRVRwUHczVzhVYTdvMUhaMjVrdEJZVU5INGh0TlBvd0dNRl9ONVd5cjZqbXlXSzdRMzN3QlZqUldTbTFMb082YlhLbnZLbVdBNmhSWkJVWVFFbkVVX3I3UkhaVG1URWxYb2ZHUXIxMVBfbWRNM0p5c0hPWWtMbTA4YjhxWmJRVWZFQnhwMDg?oc=5",
+            "published_date": "Mon, 20 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-20",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7579,
+            "positive_score": 0.176,
+            "neutral_score": 0.824,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia has capacity to supply robust AI growth despite constraints, says CEO - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWVfdnJqWlhVcDQzbHh4bzZQei11R0lpTDZnU1M1b0ZLRVJtdHZleHJPZWY5YmRxTG8yNm1UYXVCRWZ0ZVNwYlhNcDZmamJ0V1J0V3E3REpMVFJaeWhqSjBOYkJHY1ltejM3OE5UVUg0OFZrbFI3VW5hTE4zMGFLRzV5OTRkOVNReVFIUXhuVnZPUFhLVUVqRU1oWDFqaFlIMVRlcExoV280TDlQdTFmb3N3?oc=5",
+            "published_date": "Tue, 02 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-02",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9186,
+            "positive_score": 0.3,
+            "neutral_score": 0.7,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia’s CEO declines Senate testimony on China’s AI chip business - crypto.news",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2MWVRVFdQQjRBTXVXYU4wVWJ4OThfaGxfcm9veDgyY1I3NnRNbXNJZVkwb2tHSVZJbmZ5U1lXRG9QTkNYTDdZalNSMVFaU2NhWWVRRVZvYzl5ZFI1cTlKYWE4eUhzbUFv?oc=5",
+            "published_date": "Mon, 08 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-08",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon the chip company? Tech giant says it may sell AI chips as a product, not just a cloud service - Business Insider",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaTRuWlh5Qnl4R21NdzZXNC03VTZjWV8xbXJKMUxiVkl4VlpLbUh0RUNrTThVYkRacElXOWRJYmd4Zm5sWWZhME5jbzhZSER6Rm5sZHMzOGpfY0Y2SkZWUnp0UUEya0dIYmJ2elVvNlhNVXpPOV9WUWJ6NWpHNTk5VVk1TzJtSV9xUTF0cFJB?oc=5",
+            "published_date": "Wed, 29 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-29",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5632,
+            "positive_score": 0.08,
+            "neutral_score": 0.92,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Exclusive | Startup Makes Switching AI Chips Easier—and Nvidia Is a New Investor - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzEzU191bU5EM3BOX3JESTlYZWRYY3FRVmNfcDBNNGJ6MW9qMXoxeWFKbmFrSmxZRUJXUzFzRWozNjRRSklIMTJLRzFNMXNzSjMwMmlIYXhrLU04MmpmV3dxd3Z1NGtsNTkweWd3cUZZOEhBWklIM1lUSFJyVHB4TzZLQnd1YUtPVlptYnQ5dW5UTi0yc1hRN2dnSktIdzc5bjFnYlhMUQ?oc=5",
+            "published_date": "Mon, 18 May 2026 07:00:00 GMT",
+            "date": "2026-05-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.3612,
+            "positive_score": 0.099,
+            "neutral_score": 0.901,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia faces its biggest threat yet as tech giants build their own AI chips - Los Angeles Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd3ZKdnFMeXNodklIVEpQM1VyZzZheVpEZ3ZmUEdlSWdoeUZnaFBpTHBVbXhIUk9EY29ab3hHT192TFR5NXZ4S3VoaldYWXVQWW5Zb2t4SHAtTnFTSFljREZyczAzWE1MYnI2WnZxZmw1OHQ0X0tWb0MwN0ZHTF9sTDBxcTRSYVdjZHlvcHkzTWM1YTl4TDBNVmVwaGJOTElQaERLQ256djc4dk5WS1AwWGY4REwyVWc3VEttTC1iS1dBVWs?oc=5",
+            "published_date": "Wed, 06 May 2026 07:00:00 GMT",
+            "date": "2026-05-06",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8807,
+            "positive_score": 0.0,
+            "neutral_score": 0.831,
+            "negative_score": 0.169
+        },
+        {
+            "title": "AI Computing Chip Showdown: Is Nvidia Still King or Is Broadcom the Better Pick? - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaXozZTFud2ZlQlBHWXdENVI0MkFoQTJhb2VRRHI5Q3RtY3pQM3FGa2hfbjF6alpIam9DV1JZdURSOGVkU2N5YTVSLUI3T0NjZ1hxZ3FUOV94eEw4eW1FMDVKWlZDbFdTSzBKY2FxN3NWRFRUMkpLd04yXzZfZnpmcF9qU3lPalR5UTVZZGNsREpfVXpPMWJQeA?oc=5",
+            "published_date": "Tue, 02 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-02",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.135,
+            "neutral_score": 0.73,
+            "negative_score": 0.135
+        },
+        {
+            "title": "U.S. approves Chinese companies to buy Nvidia H200 AI chips - qz.com",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nRXpvVk5UWjZFcnFEekRJQ0s0UHRYTUFkTDhkS0NDVzF3anpfZUhoeVRFa19VSnl5M3RJNzdZLXR6RHlDMDFWTmFNMjBqeDR2Q3hMN01PSUliQzdFclRQY3hfUC11ZGNfUG5YTzdRanc?oc=5",
+            "published_date": "Thu, 14 May 2026 07:00:00 GMT",
+            "date": "2026-05-14",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7964,
+            "positive_score": 0.202,
+            "neutral_score": 0.798,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Shakes Up PC Market With Its Surprise Entry - Investor's Business Daily",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEVXemhnTXkwQjdTWTFFc3pGV01uWks0QXJncHpicXl2LWk5WlRnRmZfc2pjVXdPLW5QUTl2OVZqMjRZc0MxUTNxOTljM3lvbGdvSWcxX09UUXYtbkM4N1J2YUpVOHMwX3RZVUJiLUp0OFpGNnVOcUV0SlpyLVEzS0F5RE9HOGZf?oc=5",
+            "published_date": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-03",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6486,
+            "positive_score": 0.153,
+            "neutral_score": 0.847,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Introduces First PCs Designed for AI Agents - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MU0Y0VFlScVBDdDFaUXIxc1hvNlBZRnZ6NElFUHgtckZENHVMVmpvM241YjU1RnN2ejdlWEV6OFBfbldXZkItckJzOVZURWNUWmhaMUJ3SHhYd2xHWHF3VGwzeUlGTkNlc0h2UWhYbm03TXItXzEyNm1UeVk?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon's CEO Says Its AI Chips Business Is 'On Fire' - Investopedia",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2JzWE00a3FQSWlTYXNta0gwQ1NMNkRZd3dRSFR3Y3p1eks0dzhjRzlMOVBmVmJXY1NRNHA0NjU1eG16RW83enhILUs5ZE5rdEpJNXpYY2o2TTd6SEdnX3RQU0VFdXlERGJjc1c4WWZXWG8zeW13ODlUY1o3bGFLaTA4dGdGc2VFWE1VR1lKSVM3Nk53YVdr?oc=5",
+            "published_date": "Thu, 09 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-09",
+            "sentiment": "Negative",
+            "sentiment_score": -0.7351,
+            "positive_score": 0.0,
+            "neutral_score": 0.816,
+            "negative_score": 0.184
+        },
+        {
+            "title": "Nvidia posts record profit of $58.3bn amid AI chip boom - Al Jazeera",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkFqREdpdHMzU1JlWVhLd3VYd3VYaFRYc3Y5TktrVlFaVU1uQVAxbTBacUhlQk0yQVRBckpkdzQtN3FkV2dmbHJGeHowTU96Q1VfcW9nUDE0TlpGS1lZQk9SRTBUYVZRS3VwelhiaWdWVzgtRmhOQ2x0TGlpX3o5T2tlVjZVcUNCU01ld1hsMVhqRTVWcDlQMVIzSXRPZjZrbWfSAacBQVVfeXFMUGpXSFI4bjQ1anAyTXFDS2ZlNk9qTUJWZU93RzYtZ1J5R05teXdyWkdUR3ZOLWcyVUZhOFk5aWdfb0NCZmNPSHpreXNqZXRFbE5IM2UwMmRJczBNSjVhYkwzMGptNjlJSXdXMFVfMVZzeExYcFVSMkNZQzlHLUpNSTY4LU1tZkFBRXdXUzBWazJVUDEyVllFaFBoUldMZ0ZzcVRGY1pfMUU?oc=5",
+            "published_date": "Thu, 21 May 2026 07:00:00 GMT",
+            "date": "2026-05-21",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8271,
+            "positive_score": 0.199,
+            "neutral_score": 0.801,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Is Buying the Chip Supply Chain - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlZXV6cFd6aVpuTi0zaUhVQWhZSkE3X2lBVnl5UUhBWmJ2Q280OHRTcmhGdnl0ODBvZEUtYm5keWRLM3A3VTcwLVY2YUl4M2R1NGJkSkxvb3hqcWtaVGdlWk5lWGJpMDFNNGJ4ZkwzOG16QkJuRV8wQXFaSV8?oc=5",
+            "published_date": "Tue, 12 May 2026 07:00:00 GMT",
+            "date": "2026-05-12",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon and Google Eat Into Nvidia’s A.I. Chip Supremacy - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHIyZEpRLUtrWFdGNXBEZk91RGJ1aUlKZ3FXanNLQ0FLb1dPbGFxME9nVUstRWFUT19OcEd2SHlmdkc5TjZtUmFYT3NRR09Od1g0elRpVlRYTzZIS0lUZEJvbVJrak1PS3JTelpENmlIWUMtcmJQLTh1c3VKQnJCdjlNMG9HallhSnZNTEp2MmtUVW8?oc=5",
+            "published_date": "Fri, 06 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-06",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5719,
+            "positive_score": 0.199,
+            "neutral_score": 0.801,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Meet the Company That's Quintupled Its Share of AI Chip Shipments in 2 Years - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVXF5TU85UHpxOXROaTB2amNydXlEN3pRR0VuYnZ6bk1WaEdOVkR3cm02SHdOV2pzMGJrTjhHb1VtWEhwYTQ3UmRUR3lGalhud2JpS0RqczJJclFKN0xXb01pdFpScHB1Q2lDbjZRaWM2a3JPLVpPcFRnWXQ5el95allxcm9YZlZ1V0NnN2tlczd3ekN5MTM0Z2JoVWFVS09kV0IzdFYwZw?oc=5",
+            "published_date": "Thu, 30 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-30",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6808,
+            "positive_score": 0.123,
+            "neutral_score": 0.877,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Chip giant Nvidia defies AI concerns with record $215bn revenue - BBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbUlfX0JJRlBLcXdrd2J4djdZY21TY181ZXlVYV9ENDNwZFdRS2VQS3NtSjJVZjltRHZ0UGVEOVR5cGw5LWtaeXQwWUxhanZFeHdIdWh2WUR0dw?oc=5",
+            "published_date": "Wed, 25 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-25",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Google announces 2 AI chips as competition with Nvidia heats up - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY1NtODR4MGotWFUyV1FLUU5FOXNNSFkyLUE4TF9DT2Z4dGl2OElUOVNXNVo5Y0FLclpEZ2xMTVdYQzJfaHdlRVVQd0tyR0xzRWFZYXR3VXJrZHM5VE9MLTZlbEtLMld0TnI0SjlORW5pOUw3TDgwTUMwNTZQbTJmQU9jZmJqM1A5NUljNXNtT0NLYVBVNW1fSjVWZTNSMTVZbVg1VEk3Q19Tb0ZNVXE0Q08tbC1WSExSRDRMcjJ2N0thcjYxcWhfSkUyaw?oc=5",
+            "published_date": "Wed, 22 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-22",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia sends blunt message on China AI chip demand - thestreet.com",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODFoOE1KX2Zfd3JqOThieExqOGpIY2JHdDlGYTJyc3BGYmlTakNiUk5IczRQZHFNZHBqbWtrUmFHaDB0VlFCZk54S0VSX1czRVFBb1BfenZqSW5LUzJEUFhDYUZzbTgyZ0hsNnJIT2VkN2dFWU9wcWlad2xQTUE4QnZBZkdvX2lPMzRPWFJLbw?oc=5",
+            "published_date": "Tue, 26 May 2026 07:00:00 GMT",
+            "date": "2026-05-26",
+            "sentiment": "Negative",
+            "sentiment_score": -0.3612,
+            "positive_score": 0.0,
+            "neutral_score": 0.866,
+            "negative_score": 0.134
+        },
+        {
+            "title": "Jensen Huang says Nvidia's new RTX Spark chip will reinvent the PC - Fox Business",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWTlIbHNpdlFuNFlqaFJHODZsbVZBMk5jbi1sWlBnd2tZelpsNEtQanhGVGNHN3pZdmlYd2RTOS1rRXhPbjVBUDJ6T1drSzVmQnBLU0JEZHNCZnFGaFZndnhIbmU0MFRudWVaTF8temZTQ3JYWmRxSUk2cVIwUFZzMk52UktwdktLSWN2aFk5V1M3TGR2M2Q00gGcAUFVX3lxTE9xbEdLR1Q4Y1JBZzB4a2VRcVJpQ0hNcE50aUV5SHZ1NWpwUlNZZ2ZmclByNFJFSmN6R1g4ODZObWE3TVIyNGJ2M3ZhSlBrSHh1dzR3TTBQX2FlcUd0QWFYcWxYX1B5UjhrOWUta1dZVUhxZ2dUZjVLQWgyVmMzOU8wMXVxZEhvT3dDY0RrRlQ1OFZDUkNsYkw1MFkyNQ?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5719,
+            "positive_score": 0.122,
+            "neutral_score": 0.878,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Google's new chips are a shot at Nvidia — and a big hint at where AI goes next - Business Insider",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObnZSMDl6TW5ZOEIxRUVsRERpZDFKMURCQ3U1eEcyTTJOWDZ2V3hkYXR2YWt3S0d3RmtKQ3NJRmE4TjF1dFNZcldrLTdZYU96dFVmcjdhNzJMU0psLTQ0V1F6ZkhzRUNjY0Fxb2JoanA4RnRBcDY2Q09zYWVmWkYxNEdUTUpKRXYycmM4WTFsR1A1QQ?oc=5",
+            "published_date": "Wed, 22 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-22",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia's $4.9 trillion chip empire has a new problem: its biggest customers - Business Insider",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOHAyXzNCOFlkZnBEUnVEN01ZNFNoZDVWdmNNeVRMMklsVTNFOGZFZkF0bFhfclZITkstQUtrSDFDMTNVSC1xWmVnLUtSNFduckVRb3dGVS1NLXEwTkNPRFdvdzE1ZjhwaDhjT2dob2lLSmN4NjZ4TjJxUGtmXzhTSWwzcUNpeW54aFdrUl9oN0ZGajZCbUE?oc=5",
+            "published_date": "Thu, 30 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-30",
+            "sentiment": "Negative",
+            "sentiment_score": -0.7964,
+            "positive_score": 0.0,
+            "neutral_score": 0.835,
+            "negative_score": 0.165
+        },
+        {
+            "title": "OpenAI is unsatisfied with some Nvidia chips and looking for alternatives, sources say - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYnVFUmVoajZSWDVNYUtNX1dLZEltZ1J3VVkyYjFqXzVidnoxc0hJYTRmNDVwVjN1VmU0cGpNUHYwUUkwb3hBVFJPc0d4SnVCVEFRU0xqOHh5VS1SVl9zZVNvOHJBTmw4cDJMbXBjSTBNcDJzZ09TN2F1c2ZaOUdBX3pfOGYxX0dlTEdSQmp5eDJrT3JPdDBwbzlMMWVrVWE4eHJhejJST1RFV05zT2hNTDNPWm51TzFCR2JfMUFXaw?oc=5",
+            "published_date": "Tue, 03 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-03",
+            "sentiment": "Negative",
+            "sentiment_score": -0.7964,
+            "positive_score": 0.0,
+            "neutral_score": 0.835,
+            "negative_score": 0.165
+        },
+        {
+            "title": "Google challenges Nvidia with new chips to speed up AI - Los Angeles Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUG1rUExLX2s1Yl83OUNPMlhnS1FrNWFtUHdjSXZBcXZpQXpzZy1JU2dCMWJIbGtqYXhKV0V3aVlaTlkzWkRXNjA0eDA4VDhYUnNmbmduMVZpdC0wc09zZktVY1o4M2xuSjdWY1hoX0pBcjlSbkZxSFZ2Vl9COHY1VHhaOVd4ZVd6XzV0UGx1Q09XcldVcTdGV3dLWWJyeDJpZmR6N01lVQ?oc=5",
+            "published_date": "Mon, 20 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-20",
+            "sentiment": "Positive",
+            "sentiment_score": 0.2263,
+            "positive_score": 0.093,
+            "neutral_score": 0.907,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Built the A.I. Era. Now It Has to Defend It. - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUFyM3AyTWtodVpLMFVZeXIyS0JlRGdiQnRmaHpZQmxBSFcxSEs4Mm5iS2pxQnZhd29PeWgwSEVxUzYxdkZ3Q3Blb2FROVhwVG5oNDlLVkJ1V1ByYklFemMxbC1JaXpoajdRb1dyY1lkMEZVZm5HVjhZb3pkQmJTZnB3?oc=5",
+            "published_date": "Mon, 16 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-16",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Andy Jassy is so bullish on Amazon's chips that he took a rare shot at Nvidia - Business Insider",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHBtOUxqdGIwdzdGTl9rRjB5YVBZUWxjUktSdTlDMHlXZHByOU10bWlaZ3VxRnpCUXplYmxWY1U3aFlBc0xOTVhlQWxpRVRVTVBWVXZwZjZPRzZGNEhPRTRkRGRrVk9PdTBNRmVIS01jV1hjYUpNQXRySmNpellUN0tiWnNhVUI1VlNVeUhCeUdPaEh1UnNjTzZTb3ZYcE1YZlR6bmVhMm5Vb3M?oc=5",
+            "published_date": "Thu, 09 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-09",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Racing to Catch Up With Nvidia, AMD Signs Chips-for-Stock Deal With Meta - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jMnRwUTk4amRwMmhfVVNfdDdBR0xJRF9QN3o1SzJaTHYwa3ZBNXBGMmpwSzZCMFFFNF9qVmZGU0VxUElDVTJRVXF5dzlZbEpMLW5EU1ZGVmt3VmxDUE1Od3JBZU1NUl9FZHlqUi1fTzRleVR0?oc=5",
+            "published_date": "Tue, 24 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-24",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia’s AI Monopoly Could Push It to Become a $10 Trillion Company by 2030 - Barchart.com",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1BjbmJUYmxwS2ZVbnI3STRZVFRCckVKR1hGTFVWSkE1R1gtcG1YdFJSb3Jncl9DREVTRzU4aDBDTHNvY2h5Tno5SXc3VUxQcWZZTUN1ZEpoM0IzUW1mdEZCRFNNNHlLME4wRElNM1JPeUJhQVBBQ3dmSVZlaWRBLWtpUVhWYWI0cTFPRW9JWUdaa0dvWGM2RGc4SFExNEFKTklqdV9Ja0FBejB6VHQxNFpRYUw0YzFY?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia's latest record earnings fail to impress investors - BBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9acnFWSVR0WTRLWV9oVUQzRVdzM3JEMUdadXlSeUZIMkRiemdFWUlMRktCTmwtYXNWVml5YnI5dFlHOHQ0VDZvRkJPZkhCMTgzQ3NfT002bGJ2UQ?oc=5",
+            "published_date": "Thu, 21 May 2026 07:00:00 GMT",
+            "date": "2026-05-21",
+            "sentiment": "Negative",
+            "sentiment_score": -0.4215,
+            "positive_score": 0.206,
+            "neutral_score": 0.545,
+            "negative_score": 0.249
+        },
+        {
+            "title": "Nvidia is expanding its empire - The Economist",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUppOXRQUEw0bm51T0JXSjItTEg4NjdydnlXMHBxbS1yMFM1R3BKcm9qRzhoTGh0NDVrWmZRUEZ5R0hsLWZPUFJBNmVoSlVva3hUeHl6NEJRWExNd1FaZTBLNmxLYUtPMFpRcWw0VzVFczhqZGZzSDVTeEFEMzlUUmhR?oc=5",
+            "published_date": "Tue, 17 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon eyeing to compete with Nvidia with direct AI chip sales - varindia.com",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEdGeFBnSVN0cmJCOWNFQlUwSndqamh0aEFtUm05ZERJajc5alZ4bUJEa1htRXlYZ0xYRUVfMXFTanpUbGpmXzdTeVZNOU1tQV92Wk43d09LT1hhZWg4YndtUldvNkpqUTN3WTZTV2dhN2t3NlZpYnh0UnZ2SDdScW1uR1JINmlVaHZWZ2w2VHB6RklNOExB?oc=5",
+            "published_date": "Mon, 22 Jun 2026 08:01:10 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.4767,
+            "positive_score": 0.127,
+            "neutral_score": 0.873,
+            "negative_score": 0.0
+        },
+        {
+            "title": "First Windows PC powered by Nvidia chips to debut next week, Axios reports - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWnVLOHBlWmZIZ3gyME1WZ3ZUY2VkU2VwdFYzR1FzNV9hTEM5bW16SUxrYmx5ZzdWSGxnSTRzeHJBOE5paGRWUnQ3QW1nYVBkYVY5OExaRlZoV0pMV1NVTDJTbGZTMFFjNzc0WWNhbVppaThrZUIzU1FmOVJBU1c4Q2NiSTVxeE1TRXM1VHp6YU15THBJR25KSloxZ3BhMDl6eElCdlc1U2lRM3dIVTdVclRZckhSUQ?oc=5",
+            "published_date": "Sat, 30 May 2026 07:00:00 GMT",
+            "date": "2026-05-30",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia to provide 1 gigawatt of AI chips, make 'significant investment' in OpenAI rival Thinking Machines Labs - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1c1V0lGRHBOcVNrYjczT0lBZkRBQmIySFF0Ul9zbWRZeFg3MGJjak9pWmRwVXZPa0twNDItSVl0alBHeExDVEVaaEh0R0EyQmR3RFBZNjBlNC1KYi1OdzkwaFAzbEE0MXM5Rm5wR3Y0UlN2eVdGcHhJeEg5ZFNBVG1zblJNVThWUURpZGhtUlUzMk1mZ2Flcl9nUkY0NkFKbW9fZkowTVdHUlF0REZIUXhucTkwdDdnbDUySEVhOUZZb0xBUFdHa2hoQWVZNzNTNTZUWFp2YW9wN1NrZlZQVkptb1B6TFcy?oc=5",
+            "published_date": "Tue, 10 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-10",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5267,
+            "positive_score": 0.088,
+            "neutral_score": 0.912,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Meet the Biggest Threat to Nvidia in AI Chips. It's Not AMD, Intel, or Broadcom. - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEF0ckF6V1FLaE0zSDNYV0o2bDdmTElOTURvaEgxM0NUX25ZSVVmOTVtME4tNVp6Z1Y4RmFwZFVtdlRFel95ZnpUVmhWMGxKVklvbDBJdGNvX1ZOR1dNN0xWVzVGdE9NZmxCaDhlSTRfMkFxbFpZYkZhR3V3dTBhWktqLXdoblZfRkt4WG1JcjVjdXJP?oc=5",
+            "published_date": "Sat, 25 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-25",
+            "sentiment": "Negative",
+            "sentiment_score": -0.9578,
+            "positive_score": 0.0,
+            "neutral_score": 0.726,
+            "negative_score": 0.274
+        },
+        {
+            "title": "Nvidia and Meta expand GPU team up with millions of additional AI chips - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEc1R3NCLTZRdDgwVWd6UDR5ZXB5SXd4Q0c2dlBUbVpnT1ZzRU8xMnh5bWNEa1BuS25zRHg3Qk45OW1QaVk3MlE1MEhta25icVhvYkw5UXd0MjU2U2gtVmljdFBrMzM1X1FKQzRPNG9uVllMb0lRSXFvQWx3TWFmaDAyaTNIMFhabl9maFdRek1jcVpBOEJaeFMzbUgxbF82dXRKTjVCZzRqZm9iNkUwbjNyQmZ6WkYw?oc=5",
+            "published_date": "Sun, 15 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-15",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7096,
+            "positive_score": 0.136,
+            "neutral_score": 0.864,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Co-founder of tech company charged with diverting $2.5 billion in Nvidia AI chips to China in violation of export laws - CNN",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1dRY002dkdydm5MOTFIS2IyUUl5WnI4RGxlenNGNGNLcGJ5bXpkeVFSMUl6TnFHbmJ3d3VINmZaME5taHBBdDIyUHdSOFQxVHIya05vY21ZWnpuNVhZZXJHRDhpUnBjUV9rQWFhUG5NS0cxbFZmMXUwWHV0ZzQ3YUIyNTh5dDEzUkw4Q1ZMaFVXa2Qwc2c?oc=5",
+            "published_date": "Fri, 20 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-20",
+            "sentiment": "Negative",
+            "sentiment_score": -0.9186,
+            "positive_score": 0.0,
+            "neutral_score": 0.797,
+            "negative_score": 0.203
+        },
+        {
+            "title": "Top 25+ AI Chip Makers: NVIDIA & Its Competitors - AIMultiple",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UYlQtNjVDT09maWxpR0pGbEU0MGxYaDdad1VzYnp6cXBTcjc4RlY0TXJ0SVVvb0NTU19DdkVCbFFOVjk1MUNmdUg4UjhEdw?oc=5",
+            "published_date": "Fri, 15 May 2026 07:00:00 GMT",
+            "date": "2026-05-15",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5267,
+            "positive_score": 0.157,
+            "neutral_score": 0.843,
+            "negative_score": 0.0
+        },
+        {
+            "title": "How Nvidia became the first $5 trillion company, in 4 charts - CNN",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS25jaXJQME4tSWNIQXY1Tk93Skd0ek5rcU93eWJwLU5yMC10VTZUR0tLRXBiSjdVdHFLLUhJWTdhRGM1VkthREtNSlR2SjZKeDFFNEduYlNzbHZvdDNrVkRUb2tRcklxZ2VZVEZPM281bk1NV2RqTW93UWk2UE9obUh0bXY?oc=5",
+            "published_date": "Sat, 07 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-07",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia bets on AI inference as chip revenue opportunity hits $1 trillion - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzZqLTZuMnJNcm0wVG9VTFpSSnlZZTJvX3NXRTczU21sSFh1QU5rZUd0MDk3dE9xYWFOak8xblh4ZV9ONEstbTNzNDdyeXNsUzA1UktZMmR6YnJvTzdhVUMyOFFOaVVPdG1kY0lhVm5CdzJkV2Z3Q0hSRHYyWmZ6Rl9DZFduVURFcTVLTkdaYnR4TWxsa0JGV3F5V3Q3QzItTFVBZWVvajZOZzdiYW5MSk1iYnFvdDFN?oc=5",
+            "published_date": "Wed, 18 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8126,
+            "positive_score": 0.181,
+            "neutral_score": 0.819,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Taiwan suspects Nvidia chips smuggled to China via Japan - The Japan Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDNhRUxBcHRFUVJxNzVRTXlld1FuUlpLYnZfMFZnSDExcXNaMVYtemN2a2dUUmtEdGVXcThmdExKdEtabVdWdHFFUGxjNnV4VEVZRGNQMUJEMzQxdUpHOU9rSmoxV2lxNDRGU0dPczVnVlpGZlRQUVRfdmxTcWJzb1k1TQ?oc=5",
+            "published_date": "Thu, 28 May 2026 07:00:00 GMT",
+            "date": "2026-05-28",
+            "sentiment": "Negative",
+            "sentiment_score": -0.9136,
+            "positive_score": 0.0,
+            "neutral_score": 0.685,
+            "negative_score": 0.315
+        },
+        {
+            "title": "Nvidia Says It Is Restarting Production of AI Chips for Sale in China - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDhwMDFUSE8xLXdkOTFLbmZCNW1hcnN2NXVId3F0ZTczZjJRdVBQMWhaVHBSZEd0U1JBamZKdzh4ZnplclBHTnlVZ1NWcXBDWi1ob3p5WjZFZzZKdzFnaDZ2bW1fMGZHQW5iRkc1U2tIQndHSHFPLUN2NkNNQkxoNG51dzJqZFNYRUdWNXIxMHhfbktfRFE5a3RGWDNZSkp3dFZEVkpnaDVPdw?oc=5",
+            "published_date": "Tue, 17 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Exclusive | Nvidia Plans New Chip to Speed AI Processing, Shake Up Computing Market - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXZhNXNybnYtLXctajFWZW9rQlRoVS00UXphTFRjZlhaMzZJMlR6b0VKczRvQllLWEZMSnhDSzFISFIwMzl0b0FxM3JTY1NFcXJzcXd2T3d1VjJZZEgwVVlfbDNBVEt6SS1CUW41NkVxZEVkc2xVV05CektrSHRNYkNuY1NXdjNjWHhReDJuUDMwVFFxVzA3cGFpMURFU3lpQUVuby01TUhncmM?oc=5",
+            "published_date": "Fri, 27 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-27",
+            "sentiment": "Negative",
+            "sentiment_score": -0.1531,
+            "positive_score": 0.089,
+            "neutral_score": 0.81,
+            "negative_score": 0.101
+        },
+        {
+            "title": "Nvidia stock slips as investors weigh rising competition from Google and Amazon - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZzA3Q0RKbElHbUZndXllM0lzejJfNG1FVFg4R2hZNjVnTWlScGNwanRERUdpS1pWVEoxdExPMnpLemI3UVVINFBpeld2QUZBeFFGV1R0MXFJb3A0OERUU2gta1FUNEU5MklHeEl5SzhWWWpoOS1kY1ZQalJkWTBYdlJqNmYybEMyTjAxTzRVRm9yREtFODNlQzd3ZzFTTEs2TVRMS25PZ09ldHIxak5aaEpGQXpmV0lpNlR1QVBwQURsRGlWUjdMcUswVjQyQ2ZYUnc?oc=5",
+            "published_date": "Thu, 30 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-30",
+            "sentiment": "Positive",
+            "sentiment_score": 0.4767,
+            "positive_score": 0.111,
+            "neutral_score": 0.889,
+            "negative_score": 0.0
+        },
+        {
+            "title": "US Indicts Three In Second Nvidia AI Chip Smuggling Case Linked To Supermicro Servers - crn.com",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNFRxQlM4ZEZpbzdyZzRWS3R6djhfVjBMQTdpWFFBZks0QU5xRnFpNS1xc1c2cjJQdV9DbTdVZ3hIUGU5bEZrTHVOcjhqS19obEZfbkE1R2NZY1ppbE5ka194d3V3QkNWaU9HQXNUZHlfSlVRT1NySUZZYWE0UkdfOVY3YktFTWYyV3VKcHFVc0UxZ2pWUEQ3YlB5Rl80bmtpRGFkSnJLUGE4SVVFWlVaaTBZbndPMU1mSWxXYXYyM29pUQ?oc=5",
+            "published_date": "Thu, 26 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-26",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8519,
+            "positive_score": 0.0,
+            "neutral_score": 0.826,
+            "negative_score": 0.174
+        },
+        {
+            "title": "Nvidia results are AI market's biggest test amid competitive worries - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLXFKeXlrelMzaGx4TnQ2SjIxTTN5c0RfcTN0Rkh3NzJBU2ZsYzV0ZDhRU3JrSWFHakdlc3hkZ1B4NGp2Z29mNG1RcWpDNDZXNlk4OVR2bGZLZlhqbG5CZ1AyeV9YR1ljOU9nRFFlNkw5M1BkQnliNzRwcnRaYi04UWhZX2p4ZXZhbVFvaVJJSWc4UXhFdTJVZUhMRFh4QnBkb2UtMnZRSWN2VWwyT0ZIbW9R?oc=5",
+            "published_date": "Tue, 24 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-24",
+            "sentiment": "Negative",
+            "sentiment_score": -0.6486,
+            "positive_score": 0.12,
+            "neutral_score": 0.682,
+            "negative_score": 0.198
+        },
+        {
+            "title": "Nvidia Just Increased Its Holding by 95% in This AI Stock That's Climbed Nearly 50% This Year. - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZS1tcC1MZlVaem5Zd19NLWRwbmdhOWg0QVZtQzVZQ3Q2YmRyTW1qa0hnRXZYOUx0OFlWbEx2S09kZk9xSWtpVWFrY1ZNMjNlYThRRVlrWWdoenNTY1BEMkRPN3JKYU1sNjN3SGMxOUVfeVVOTWxhYnlaMFJmTzVLdmp1YkhycGlXSFJISWtkUlVJa2I3T0RPbw?oc=5",
+            "published_date": "Tue, 26 May 2026 07:00:00 GMT",
+            "date": "2026-05-26",
+            "sentiment": "Negative",
+            "sentiment_score": -0.5267,
+            "positive_score": 0.089,
+            "neutral_score": 0.789,
+            "negative_score": 0.123
+        },
+        {
+            "title": "Nvidia restarting manufacturing of China AI chip variant, CEO says - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVWg5Ql96YWdIZWdneXBuU2tsS2FKb0FJQUkxSVVBeVVianU5bnhrRnZYTmZiaGxWbTZZOTB0T0t6ZUowRkEyMU50ZWQ2UUNPeG1PTE1DZ1c0QVh5T2tOWTA1WUlMcUNCV01tNTVZeGt2cEpiVzJFb2ZkcjMzT3p1NnJRTWtjU0NhUWhjZFFhdjliOXB6ODVxUF8teFBmOGZkSXNKSHhjWHJxejlTXzJTbXpVOUFDenAtRi0wYg?oc=5",
+            "published_date": "Tue, 17 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Trio charged over alleged plot to smuggle Nvidia chips from US to China - BBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qQ09TZVJyV3RKZWE4YzA3Z0pVU1pJSEZ4UXZ3SDNPZUpUbGFwd1N5S3l5WlU2elhWd181emtqYk1JdGdBdnM4VzRLRDYtc0xKci1BSlFuM1FSUQ?oc=5",
+            "published_date": "Thu, 19 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-19",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8807,
+            "positive_score": 0.0,
+            "neutral_score": 0.742,
+            "negative_score": 0.258
+        },
+        {
+            "title": "Nvidia’s Quarterly Profit Hits $43 Billion on Strong A.I. Chip Sales - The New York Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05U1hKbXlmNkNSV0czelNadFNEQkJqcVduZ0owSDItOTVLaHFJZnpMQ19hNHBROGFXS3hHMnh3czR0RlBqM29ocVdGYWVxcmF4WmRzTlZiSTZvNGFDczVEd3ZuaFFwN2J4TllFUENaZVBTbFBx?oc=5",
+            "published_date": "Thu, 26 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-26",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9559,
+            "positive_score": 0.312,
+            "neutral_score": 0.688,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Jensen Huang Just Said This AI Chip Stock Could Be the Next $1 Trillion Company (Hint: It's Not AMD or Sandisk) - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTEtQVlBmdmhWZmFMS0Zmak9UZHYzUEZXeVV1dGYxUGxDcmJ2aTVmc3FVSmxDanBhZ25QVlVFa3ZUOTVLRmNsanJ1ejlvN2FaMDJHUzFzb0hyM0NaY3hvR3pQMWZrMDUyLVBBTjVabzBmZlE0bEl2SWFMQXp2eWMxTFVubmdoUDVmbXJJMDlzVVBSR25YZGc?oc=5",
+            "published_date": "Fri, 05 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-05",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8271,
+            "positive_score": 0.0,
+            "neutral_score": 0.891,
+            "negative_score": 0.109
+        },
+        {
+            "title": "Nvidia just laid out what’s next for the tech that made it the world’s most valuable company - CNN",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HYS1wS3MtdlNzYkd1MHhCM1hVczhQUkUtcVdfUHhKclljbUhMbFVsYVJxSHQzOHRTX2J6RUdoVDNuVDNpUFppV0dlbzhaV2hUR1ZBb1Q1NUdQVnExMDdsNXRISEphRE1kRHlwVg?oc=5",
+            "published_date": "Mon, 05 Jan 2026 08:00:00 GMT",
+            "date": "2026-01-05",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8801,
+            "positive_score": 0.161,
+            "neutral_score": 0.839,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia’s CEO Projects $1 Trillion in AI Chip Sales as New Computing Era Begins - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMExoZFM5NWhyekRjT0lhWTI5NWZlMFQ3UTlUSzlCaTR4eHFjRnh3T25kOGRUbkt0T0taVlI2d2s3S2VaSzdQRGp4UUQzSDNpbU9OcHBnZ1J4TXVoMUZOYkRtTVptMzlhUURiVmlSa2ZReTFXSS1qdW9ndl8wbFBhMGVQdzNsajFKVE9NQXJjUU9YYnNyZmNPV0dWcmQyN3RCaDlSVmc0RlRJY3hXNUM0TjlOTQ?oc=5",
+            "published_date": "Mon, 16 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-16",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Meet the Company That's Quintupled Its Share of AI Chip Shipments in 2 Years - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOE1HV2djdmhwbG1JNGZVM08wNW5tR0VNMTJaTFVKV3Jwcmt0bkVuR0dTbTBYVnd5ZUlheGRMYlY4XzNBQ0ozWXNPZ1BwbFFMZEVZTUZXUE56QXZyOHoxTmxndFlaYzFyNDgyb0ZaNFFxR2JpRFNZMjVVanU2enFVZFZsWGdSXzZFZDdQODFhTk03Z3k1NE8w?oc=5",
+            "published_date": "Thu, 30 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-30",
+            "sentiment": "Negative",
+            "sentiment_score": -0.4767,
+            "positive_score": 0.106,
+            "neutral_score": 0.754,
+            "negative_score": 0.14
+        },
+        {
+            "title": "Nvidia rival tells CNBC it's seeking at least $100 million in funding as European AI chip market booms - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeG9yWHNfUVZJUW9Rd19PbnE5elVSXzY2WFhvd2ZWYTRlN1k5QUlLRmk5XzNyOEhfYjFwazRVSXVBTEE1R2ZQZHNtTVhDTmwxZjkyMmU1bzRsSnY0a3diOTUtSFJMeGNENkpXd0U1N3dLU1dmc002NGtnTUFuaV8yYUM0bndFR3I5U2lOY2JB0gGTAUFVX3lxTE9SU0hXMzN2YVpuVXRLajdsWF9faFdRS2tvMllhTXE2U2hzZkNNU1JtNEFCTFhWdm1wQllQM1VqVGZtRkVpdHJSZnI4d2txSUx6bHR0U3pYRTc1cVBhbVZkS2lOMDc3TWJmdDF6WkpWM3ZEMG9uTGJyVjh5azlOY0d4TFFnUl9uN2N6T2tCVkItQi1Jaw?oc=5",
+            "published_date": "Mon, 20 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-20",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon, Apple, and Nvidia Can't Make AI Chips Without This Company. Here's Why Its Growth Stock Could Soar. - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdS16dVR4YVhfXzFoZlU5Vm5ZZ1M1eElwZlFyblRBbXg5S0c0Tm5PUVNHU0s4ZkJsZlNQT0hPR19YcjNNaUV0Sk5PMDVTbVJ6WVpITTRyTzJzcEd5dlcwcV8tQXZkMHhBYTgzdGY0S2F1S2FNTFBRREVMSnYwTDhFQU9aNWIxSlhEeU1EaDQtdjMzeFg3eUpZdw?oc=5",
+            "published_date": "Thu, 02 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-02",
+            "sentiment": "Positive",
+            "sentiment_score": 0.296,
+            "positive_score": 0.166,
+            "neutral_score": 0.722,
+            "negative_score": 0.112
+        },
+        {
+            "title": "Nvidia Built an AI Chip Empire. But It's This Other Creation That Makes the Stock a Screaming Buy Today. - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2hOXzdSTm5FY2pzdEFkV29EbTZLNDdTZmdFRWZjbjYyN2c2VXF3TVpUdHZ4Q0M4NWtQN2g2QVBQbkZSRXZxc2RnU2FVR1AtUWxwZHI2eU1td0NsamJPb0VBbDF0OGVZb3BiaE5ieEpOUldySVBlWEh6Z1VRd0RUREp0eVptekJUVklGQlJGXzBXNmRrcGU0?oc=5",
+            "published_date": "Sun, 12 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-12",
+            "sentiment": "Negative",
+            "sentiment_score": -0.9413,
+            "positive_score": 0.09,
+            "neutral_score": 0.665,
+            "negative_score": 0.245
+        },
+        {
+            "title": "China AI Firm Discloses $92 Million of Banned Nvidia Chip Servers to Beijing - Bloomberg",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV2U5M3hiaVdMb1pUdE0wNnFvLXpKcWppU2xib1E5WWVDX2U5UGY2SHMxTXBKc1NEbDJnaEFWeWVScW5yX2VXOTJxd1g5QWlZM3k3d1Q4VGR0V0U3Njgxcng2ZWJOTmNnUWQ1bEdwWEdUOG1fZFZuckd5MWJ2VldZM2g0RHk1M29hWHQzXzJEQlNCb0c0TlJaZzV2X3o3UnA3ei1ub1hYbnNJUm1FLWRfaUdiTW0xNzBwd3NheXUzenRzRUN1?oc=5",
+            "published_date": "Fri, 10 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-10",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8402,
+            "positive_score": 0.0,
+            "neutral_score": 0.82,
+            "negative_score": 0.18
+        },
+        {
+            "title": "Jensen Huang Just Called This the Next Trillion-Dollar AI Chip Stock - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFhHQmJ3YWdkYlZJejFRaEJOc1BDd1ZHWUV0elJOLWdMbjdpbS1fWVNSWVBsMXB1Rkx2bm00Mm1MOTFTNkUtYk5RWkMzSFpUQW8yc0EtcHFuQnhaeUR6U3RDSU1kcEdBUDdXNm1tVm0yU0QyNGg3MnBZenhKeEVVX2VtOWp1MUFuY1N1V2RmSnVVZ2I3Q0duOG9KbHFwbV9RNC1ULTY4a0tuR3BLdTZabQ?oc=5",
+            "published_date": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-03",
+            "sentiment": "Negative",
+            "sentiment_score": -0.8271,
+            "positive_score": 0.0,
+            "neutral_score": 0.825,
+            "negative_score": 0.175
+        },
+        {
+            "title": "Exclusive | China’s ByteDance Gets Access to Top Nvidia AI Chips - WSJ",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUhubDRvVC1CWXdTbmsybGJ6VjBOb19rcWJlbXBucjJ5ZndVY2FZNmNDQWVOZW9QOThsWG1yTThkbVlvU0g2ZnFnbXpYUV9iNElpdkU2NzVyU1BYODlfZl9ONVVxOTQyMWVTN04xUHpqUzVUcV9NaWp0ZTUzQmVGZkdZTjE0XzRSc1RzajNB?oc=5",
+            "published_date": "Thu, 12 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-12",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7096,
+            "positive_score": 0.236,
+            "neutral_score": 0.764,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Trump administration greenlights Nvidia AI chip exports to China - Fox Business",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3FQZXVuZ2NyaU8yajB2WW05Sk9WbThpYWxGVUVPb3ZHd01VSF9hZEVNWnNFclBYUXlUSE01Q3F6ckRyWkwxRXp0aDFtb0xHaTYzSERwOHpMRGJWbENURk9aTW5uRGdJS1Y3aFFscXpfNGc5cDdneFRwVEcwWWFlZTRoTFk4TWJwbVJ0RkVFdkc1aENUb3IyOUhNeUtORnPSAaQBQVVfeXFMUFRrbnVILTdISEotVXZBdy1oMFBQd3VqY0lXcjMxLU9QenpQNXh6N2hJT0d2UnZ1eDVrU1dUc01LVWdsenBXLTVqNHVvUXpQSnRJV3NmeERZckFGSkZxV2UzZGlHQl96d0huVzdGdDQxR09OZGwxbm1pbGRTOUVLRmYzSU9yLTVscnZnTUV4SkZJWUctOGZiZmQtS3lwS1I5WW9IdE4?oc=5",
+            "published_date": "Wed, 14 Jan 2026 08:00:00 GMT",
+            "date": "2026-01-14",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia to sell Meta millions of chips in multiyear deal - Reuters",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjRneWhXR1JiM1NQMXd1ZU5KMC1sVnpKUC11VktoZEpFMm5UenFTWllsUFhobUloOW5IOFJ1WFg4QnhROG9kZnFLNUFKM2pEV0FjUFdCSXFZVnJqaXpZOE5Rek44aFlFRDZabGJVX0NOVU1zSGJjQ1luNzNuYXJTbFBaTXMwMkp1aGw3UXhTdTZvczZmcXc?oc=5",
+            "published_date": "Tue, 17 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Amazon CEO's AI chip vision could end up challenging Nvidia - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTGJoTC1nYWlidlM0SVh3R3BRWmt5QkJUYkQ0QUNVMEZUclpIZHNpaGN6ZUhIYVp5TDNBXzBOZjN4aWI4NXNnMWZUQ0kzVmNlaHpJLXIxTGhqSkVFTUJTWWpoUTk4SGdJT1BDLWp1WXJaTm1VZThBNndjbUpoNzAtOW1hdzZJNHFhSnVDWXAyTWhiaEhzcXQ1VGwtLW04Z2NRaWxwZHZSRy0?oc=5",
+            "published_date": "Thu, 09 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-09",
+            "sentiment": "Positive",
+            "sentiment_score": 0.872,
+            "positive_score": 0.354,
+            "neutral_score": 0.646,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Stock Extends Winning Streak On China News - Investor's Business Daily",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXhwRFpuVTlXcUpZdGlMZ0stQlVkaVJuZkh3MW9NNnFlTXVFRXpWcHJSVUJjVnJZWFdYdXZ2LU15a2FsMEhXbjlWRV9wc0RLcW84Y1RrYVFWbHFvOXRTdGJkSExTMlpubnVpT2ZfcFhRSkhUQ0lHUWN3Sk5rRG90ZVZDY0FJRi16RTh2YTZ3NA?oc=5",
+            "published_date": "Thu, 14 May 2026 07:00:00 GMT",
+            "date": "2026-05-14",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9136,
+            "positive_score": 0.336,
+            "neutral_score": 0.664,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Ranked: The Companies That Sell the Most AI Chips - Visual Capitalist",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSktpMVVzTGoydGpibEtja095MU9XLUVtLUJ5bzV5amUybU5PZ28wTjZYSDEwbTRBbUp5bUZXR1BlQVp1NDdud0g2d0VUVTZpUGtwX21CZXQtT0Fsb0hMb0h5cnJ2WGljYlo4X2UtZ1I4Q2FIME5RSFRDTlZBSmpaWkdLdUgzOGpKRHc?oc=5",
+            "published_date": "Thu, 23 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-23",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Prediction: This Trillion-Dollar AI Titan Will Outperform Nvidia Through the End of 2027 - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2hfUXYxUDRQNXBmVUYxRG1YcW1IT2R5ajNobGpDSEFIV1JSZUNZVVJyd3pTajd5MFBRODR6MlplRGVzSUZCS2pCeVYtTFZCWFA1RGV5bkJwWWJBakRPZnVSRXF1TGJZcUgxeTJ1TnkyckcxcnpqemE4dWhqeFBGeEZjQXp3by03bEY0ZFhmMEl2b2R2b1ZQSTVhM1ByU3VFclE?oc=5",
+            "published_date": "Thu, 09 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-09",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Is Nvidia Still the Best AI Stock to Buy in 2026, or Is This Challenger? - The Motley Fool",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0Y3XzYxWml4RkhKNXBkV1NEWTdJcUVER0RjZUxFWWNQSl9BeDVveTV4ckdxbTQxTG5lamlUSjVfRTRRNlFtcXZMODlpOG83TjhBRlJUSllYd3FRcVhXdUQzR21qODZjNVFEUDBEdDVOZC1fV1VOc0NxblNTaTV0SUlpaXZjSzJfM1o5M2ZVelhBS1ZsSVE?oc=5",
+            "published_date": "Sat, 09 May 2026 07:00:00 GMT",
+            "date": "2026-05-09",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8525,
+            "positive_score": 0.244,
+            "neutral_score": 0.638,
+            "negative_score": 0.118
+        },
+        {
+            "title": "Supermicro Delivers NVIDIA Vera Rubin NVL4 End-to-End DCBBS Blueprint with Native FP64 Performance for Converged HPC and AI Infrastructure - Supermicro",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWGFxUGtXRjNRVE0wV25uWmJ4ZXRTZmNNMGNfaUQzUkI4RWhYU1ZTMTVLcTcyOWoyV2w1cmdTVGoxRDYxVW5rWHJnU2RjSHlWUWRsclNGdFh4Y0s5VkRPVVhJRll2MlhPX3FteDRZb2lfOVA2T09aOVBZYnFxdHhhUU1XTHg0ZFpvdGRmdlVNRTVxTHprZWthbnIwaGtwUGp6eEtfVnZkTzdpTlk5d1lVc2FVaU5IYjNTNnl6dGNNX1c3SE1jcE9JcDhDQWlGV2FiMkkxX3ZyaTJLYkV4bkRlUHhXa1ZWSzhGay1zNHdRMEprZURFaktwVXNVR2J4NkQ5Y1JoeWE2WmNwd0htT2tnNkNvV1hPbi1XVEtkeXUtT1dvaElrSzhr?oc=5",
+            "published_date": "Mon, 22 Jun 2026 08:30:12 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Google and Amazon Just Launched a Full-Frontal Assault Against Nvidia - The Globe and Mail",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa21wMkN6eE92dXlZeGQtUUtJeUJ3NjM0ODljY0M5elIwYTVkNE13QW5RNVU1eWlUZHAxaFhfUjRFRE5aS0RFWUFfQnNMQ1VIUjU1b0VGWHFfckx1ZkNUazZJTmlHcXBQUkZZZE1yMnlUNnNicHhkekhkTUVMLUZXNm5ZWmhhY3F1VnhraEpFTUxBLWdOTG9DZDlMSlczVl9DZlVXVTZjSWpnZjN3TDFPR052c3A2cndWTjhVdHZ3elBCYllraXdSRlJpV1lEUW9zT0F2YWxKR2lkMGUzOUNmTTVpakRLMkxtaFlHYQ?oc=5",
+            "published_date": "Mon, 22 Jun 2026 17:46:51 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Negative",
+            "sentiment_score": -0.7783,
+            "positive_score": 0.171,
+            "neutral_score": 0.625,
+            "negative_score": 0.204
+        },
+        {
+            "title": "NVIDIA and LG Group Build an AI Factory to Advance Physical AI, Mobility and AI Infrastructure - NVIDIA Blog",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWJQbW5PdHZoZmNCbExjaVVXX25PcVlWNWlEcmMwSU9YakFyNDRoVXNRTm1tZUdIeThxaEJjMmR2NHl5TnFHbHhla2ctWGVfQldZREsxWEVYNFZCSDFLbVlONEM5dVZvVzl3czBn?oc=5",
+            "published_date": "Sun, 07 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-07",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Extends Its Grip On The AI Datacenter Outwards - The Next Platform",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjFCa1Fmc2swMGk1TThSN184M0dKSEw2UWJDY3gtSlJaanJIVkI1Vk1rb2RjTDlFUE0zNk9acHN4QldZbXB2Si1fQmRXZUhITWRDRXRhVnNDeXVnTFZNUnRuZEN4SWo1UmlrMFB6YUsyODB1b2hsV25ld2lBUWprUHliUE1vYTREWXVyZ0FjMERqSEs5S2x6aWtrejMxRjRTUm5MZUxqYw?oc=5",
+            "published_date": "Tue, 02 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-02",
+            "sentiment": "Positive",
+            "sentiment_score": 0.3612,
+            "positive_score": 0.114,
+            "neutral_score": 0.886,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Data Center GPU Market Size, Share | Industry Report [2034] - Fortune Business Insights",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZOEhOLVRsLThWdkhVZ3hfaG1xV1ptekhLVFI4ajB6X0VWcWI2cllzLUFZa3FhbGlDSEtDY0kyNHpwb25uMWdUSkp3ZUN5N2VrelBORkFBTXRvYjNrWE9ZM3Q2TVNZdExZN2haTm40MnNTNFhGd0ZOUw?oc=5",
+            "published_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-01",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6808,
+            "positive_score": 0.148,
+            "neutral_score": 0.852,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Tests Recurring AI Data Center Model With Australian GPU Expansion - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaXFmY0dGMGdESGs5aTJJRDBPdUctNVBzeno4NkstR09BWndqV1Jaa3Q5YTZQQ2JsVDlzYVVnYUdVamdnbGMxemlucVo1QzV1MHc4cGxrVU1UM05pbTI1amNrQTdlNzc5MTlWc3ZWQzA1M0VXVHhBeWhlaFRFc1hQN0x0QWdBSTFDWUs4YjRpUGVJcVFRRXkwVHI4Yw?oc=5",
+            "published_date": "Sat, 13 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-13",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia GPU crackdown hits China-linked Southeast Asia data centers - Asia Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa3h0Zkt3Vm96bWJWd08xMW90azNUWC1Ydy0xNjFsemV1OVRid2Y0Z0xsaldZR1BxWmR6MXNEQzg4TjJqYXQ3dHZqaWM4RzFHQTdYU3BGZ2Y4MHlsWE5TZmJ3d3U0UWR5NFlSVmh3OS1KdFRCMGgtYUt5SVd6ME9BX003NG1pSDVFUWpCQnBHRGM0aFlkbVE3cEVfUUR5dw?oc=5",
+            "published_date": "Thu, 04 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-04",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Corporation | History, GPUs, & Artificial Intelligence | Britannica Money - Britannica",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMGstclM1R3lESkhtUUVPTDBHZktQWWMzcTFXa3VIR2FOcTJLcy1wQnlLMHo5MDRXeS10UTJudHRxNmpFX2hyWUZzX1ZTaVpBTng3VXBGT3ZGa0FrTXhHMg?oc=5",
+            "published_date": "Wed, 17 Jun 2026 01:37:00 GMT",
+            "date": "2026-06-17",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8519,
+            "positive_score": 0.21,
+            "neutral_score": 0.79,
+            "negative_score": 0.0
+        },
+        {
+            "title": "This Tech Startup Wants To Put A Mini Nvidia Data Center In Your Home - Here's Why - bgr.com",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11RHR2N09jbjZFRkdLQlB3ak5DQ0VmSEJ4YzlpRzVsa3Ixb3dOUzZ2QXkySG95UC1Kb1JBbFBrVEZmRTVtTjF4N1VtRm1iWWtpRmtvRUdXMzFXbE1ZOGxMUkJQeWR2cWV3ZkZaU05VQ01rT0U?oc=5",
+            "published_date": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-03",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA's H100 GPU Takes Data Centers to Space - IEEE Spectrum",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LN1Q1d2NQU2JoUFAtcW9OQWdibkY1dk1RbGZYUkpaSFU4V1JNa3M3MnRwbjVmaFV6NkE5bXV5NElOY3IzaUttNlBJdGdVSUZVQ0Zmamdn?oc=5",
+            "published_date": "Mon, 03 Nov 2025 08:00:00 GMT",
+            "date": "2025-11-03",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Making GPU Clusters More Efficient with NVIDIA Data Center Monitoring Tools - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUo5N3NQd21GNnhHVWNJcTlKaU51OVdEN2VKV01xUTFMUzlnS1h4Y0dsLUQ2cWhUcVpGSEtIZHh5LVhXMlozcTJrRDhLRVkzNDlqQmRiM2ZCc01WWFdHdlhvU01KbUNhMXdmY0RpRUJmb3c5VlRfdjBCV0xsWkdxMnc0SGo4c3o2dl9xb3d6Nm1kSlpPN0gzNGphMnQ1QlR5ZlpZaFZYdw?oc=5",
+            "published_date": "Tue, 25 Nov 2025 08:00:00 GMT",
+            "date": "2025-11-25",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8511,
+            "positive_score": 0.196,
+            "neutral_score": 0.804,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Meta Builds AI Infrastructure With NVIDIA - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2Jtb2d5VUFBazZ4U1VWS29KbmFHMkdkN1lNXzNXTHR6eUZTUjVUYWw2cndMOVhpYldLbm1Cdm1nWkxyUzFJcUo1OVBXd3lBMnBsYU1nVVNaOF9YR2pRaXNLdHowVllDdU5hNU9kWW5DV3lSWmk4MFYtQUt6ZTA1WQ?oc=5",
+            "published_date": "Tue, 17 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Optimize Data Center Efficiency for AI and HPC Workloads with Power Profiles | NVIDIA Technical Blog - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0Z6TzBZSmFoRlZmbmhzcmh6eFpyVlFTZF9ONXhMYTNUSGVVSGVQS0ljVUd1b2FmYTVUc3dVeC1wV0dONkhfczRidHJWRFhDbW1xMUtSSTdlOWtZNWNadk1TbVBFMVBXeHB2OFpLWnJRYzVqZUs1VFNNZUc5OHM2TXZMalowWVlFeXpjMzd4OC1EeWJHUUoyaHNWYXkwSXlsbzZSWHJoVENQQl9vQVl1Yg?oc=5",
+            "published_date": "Thu, 04 Dec 2025 08:00:00 GMT",
+            "date": "2025-12-04",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9442,
+            "positive_score": 0.255,
+            "neutral_score": 0.745,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Opt-In NVIDIA Software Enables Data Center Fleet Management - NVIDIA Blog",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONkZzZVlXZjU4c0V1TEs4Z3dER3FpTVF2U3dOTnNLMlZhdi1WMmNGRHN5c3pmd3NPQmRWVkkyMXN5UDhpQ1VtdXJhQW5xM2p3SllZOEd6a0ZUdnlOcDRJMHdkU1lIcGpXZVY4VGhTdkNUM2QyeVdlRVlaQTJLcC05aC00Zw?oc=5",
+            "published_date": "Wed, 10 Dec 2025 08:00:00 GMT",
+            "date": "2025-12-10",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "How Starcloud Is Bringing Data Centers to Outer Space - NVIDIA Blog",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tbUdaQ05nd1ZZYWJXeDNLdUhaNkIyclpPdmxMbjJkZVNnNjZqbGpiU255WWNHYUUtYW1qNk1sT3N2Mk5oQUF0STdRYlZhMEVoS2c?oc=5",
+            "published_date": "Wed, 15 Oct 2025 07:00:00 GMT",
+            "date": "2025-10-15",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips, One Incredible AI Supercomputer - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVTdNYW04bUY5N2s2cWlUR25KZzZ3ZlFxdUZ2MWgwZGFmSUJqNGQxV3E5M0ktZDAzOGFkMGtSaThmSnBrc09jN1ZYakpjWDlabmdJcDYxTjV1LXpmVW16MkJ1NDNFNE9sOUYxVUR0UUtWdzdE?oc=5",
+            "published_date": "Mon, 05 Jan 2026 08:00:00 GMT",
+            "date": "2026-01-05",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Vera CPU Rack for AI Factories - NVIDIA",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2b3VEdXZ1dUNFeldxdHd5UlFoblJCWjJRMllvV0dVbkZNYXl6TmVjWFJBeHBQVjJ2NTk2ZjVhZkdLQUptRFI2VVRFcmZxZ21oM2twN3VPOUZnb3AyM2Z4M2Q3ak1ULUZpUDhKQQ?oc=5",
+            "published_date": "Mon, 16 Mar 2026 19:36:39 GMT",
+            "date": "2026-03-16",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Accelerating Data Processing with NVIDIA Multi-Instance GPU and Locality Domains - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcE54VXdnOUVWUDVZRHdpWFFMVE5EWjIwNXBUWUZBR1pnYmY5RHh1UXN5R19YRlNCZmdVM0x2Qmt1ZjBlOFZBWUdDcW5fNVRJa0lGcGEyaGdMckFJdmhQd1BkLUhUT0c3Q0ZPZk9pa1dMRWFSS2tVMGNwQTAyTDZtd09YOXptTHdGSDdUYnNZM21HTmpOajhiNjBoQjBTbUROczg3RURVSmkxbjY1Mm1pLU1ERndYdDNSN1VnWVZR?oc=5",
+            "published_date": "Thu, 19 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-19",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories | NVIDIA Technical Blog - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQel9fQ2JOT1MzWGQ4S1N4b2ZuOU9QWm5yaDMzcE9DWlBXbk1NWVRZOEZpUFFwNjMxV2lTd2p5RnFubXBpdDRydHRVSU52Nm5icmdKeDlOY2FBdHBvN2ZIVUE5T3gxZ3NlU0JUY0tmMUtacHVBN3pQRE95SUxDQlhJUDM0dllOMlFDWTFnTWR1LTdGeXJDSFFDeUlpanpZUjlHa0FV?oc=5",
+            "published_date": "Mon, 13 Oct 2025 07:00:00 GMT",
+            "date": "2025-10-13",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8126,
+            "positive_score": 0.152,
+            "neutral_score": 0.848,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA and IREN Announce Strategic Partnership to Accelerate Deployment of up to 5 Gigawatts of AI Infrastructure - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWUlUT1F5eFJRbjBvYVA2bzhUV3NUSExnMTNFVDVHZWlISzR2SV9mcXQzN2ZmRzJPcE84Z2xXVjVRTzhzd21ubkFuX0UxdHhPeG96dE5McTJJcklMR2VWWnNYV0FlZHRsUkZwNlg2NERiaTRGbFQ3WWs4V1dPbjdzdVNBcmlXWVVyczNuS2hwcTRSZEJnS0hVYXp5amZ3R0habHc3bktzeW9aMC1hY3RKUnBibVZlS2JaZTNnQmVjT3lkbnNjUlB0SnE4SGtaRm9Bd1I3REY1SnRMRGNmLTV4bWtn?oc=5",
+            "published_date": "Thu, 07 May 2026 07:00:00 GMT",
+            "date": "2026-05-07",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia unveils AI computing module for space-based data centers - SpaceNews",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVhuOHhjUjJCdjF1blhpV1ZidnQ3ZGZEbFZlOXZOQmpHaGZzd3dmQ3RrWWt3Q2NXR0g2b2JlRzh2d0lvNUNLM3BQc0d0ajdPRTEzOERRYjROTGNzRTdId1dFU3c5ZmIwa3ZxWXBSbmMtRHkyam5Sa1BiaVloUHBRWmxDU2tYdmJXR21UYWVObw?oc=5",
+            "published_date": "Mon, 16 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-16",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Intel Sets Sights on Nvidia and AMD With Upcoming AI Data Center Chip Launch by Year End - Barchart.com",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbXdRMHlpNWtBbm42OVpXcTJmOGhHdmIyUVgxb2cxalY2cl9BZlRaQVVLV094dWlSOEVGbGVtNUU5TkxIWjFIcWQtMlNsN2c2NWhqZk93aHRubGFwejAwdXE2MVNjLXVuS0FYemtGaEVqOUVfRnpWUEJ6VHpwSXJUdmc4N0ZoUUVxSzdoVnZjYmF2djZiZ2V2aGIwWjR3MU0wVmJIVU80bXk1SFlMRVA3Nk1xNGZxTURBVG1OOUpMeGJ4YzB6TzVIdjlXeDE?oc=5",
+            "published_date": "Tue, 02 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-02",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia takes AI battle from the data centre to the laptop - Financial Times",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMG9NeU04ckZoVElwSGpyeTZDTnJMbUVQQ0VCRHR4OFJCdGJFdVBBbHBBZTZ4RDZMVHdsTmt0LXgyancwRG1ENDJYdFNFNXFWSkVFTXpONUloZU1FUjlvMEhuSnctaS1GaDVVYktuVEx0NHp5RVJNNU9qR0xSTFhLOXZHWW0?oc=5",
+            "published_date": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "date": "2026-06-03",
+            "sentiment": "Negative",
+            "sentiment_score": -0.7783,
+            "positive_score": 0.0,
+            "neutral_score": 0.83,
+            "negative_score": 0.17
+        },
+        {
+            "title": "Get Real-Time Visibility into GPU Usage Across Kubernetes Clusters - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNejhyZkt4R20ycmwtcnlCdkp6X2Y2Ul84S2o2QkNDWmYxeWo5NWpYeF9vRlRrQjVoZlVpaUNjQ25BS3J1TzhDMHc4Y0NvRllqUEtkVFR4emJ1RWhUQjF1Ujl0MmJDYk54MVM3V2hQQTVwMjNFb3FHanBfVDNHa0cwRzktbWlRWHU2M1dYV0M2TE53YU1jVzNDMjNWTm5CdnRIQkt3?oc=5",
+            "published_date": "Thu, 21 May 2026 07:00:00 GMT",
+            "date": "2026-05-21",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Inside the NVIDIA Vera Rubin Platform: Six New Chips, One AI Supercomputer | NVIDIA Technical Blog - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN201YmZQQ1VvVDJNcVZKdFQ2S0xwRUVZYjdmeW9sMzJzbnhmNXFTdkxSV2NMQU43SDlNMDBrUVRNZUJ3WU9DQ3hkRDFmQmFrUjZoeG1maVVXOTVBcWxRU3lITmt5MDdhSEdlNEp6ekV4NGhiRm9WS1JSUjZMV0lGWW5TeDRWSm9xaXI0RjFYZHJfb3pCbmJVcWY1TnpKaHUxaVAyaQ?oc=5",
+            "published_date": "Mon, 05 Jan 2026 08:00:00 GMT",
+            "date": "2026-01-05",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA wants to make every home a Mini Data center - Sebastian Barros Newsletter",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0ckJYZU9tNExLRVRwaEE2R2pZZngxQXZRdC1WU1lPanNJb3dmb3hPWGFKSTBoN2JJUFQyNUhyWFlaTHhpUVZvNEhmNi1IbVg1TEFremRQdlh0Rm9nZ3JWUWtxU095b2NRZVF5OWhRSnhoZElBeTBDUVVCYlE?oc=5",
+            "published_date": "Sun, 10 May 2026 07:00:00 GMT",
+            "date": "2026-05-10",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA and Partners Build America’s AI Infrastructure and Create Blueprint to Power the Next Industrial Revolution - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkZzU2FLZ3pBZGt4QzBFUmkybVA3RklCUkJPMGdpdlRaQ3RmaUVlNjFBN0NwQTUzbldRZXJLY1IzamYwcFFpa2hqamlmNVJseUhlVExfUG4zazJOSWZFM01mSkN0b0JlclI1VDBDcHVGRnZqblpYaDdwMVYwZ094YkRn?oc=5",
+            "published_date": "Tue, 28 Oct 2025 07:00:00 GMT",
+            "date": "2025-10-28",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6486,
+            "positive_score": 0.106,
+            "neutral_score": 0.894,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Delivering Flexible Performance for Future-Ready Data Centers with NVIDIA MGX | NVIDIA Technical Blog - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmZxNnZTYzRpMWp5ei1YWUdyOEtCdW9WR1dyMkoxaWJDeVVQYktWLWFYN1B0ZE8wdnF6U2RQaVlQQ3UzSDVESGhmNWZUNHpWVjY3eWNyTFV5NVhvTzROcXowTm80MGY4U0N6RC1YQVhBS3l0R09XaW0wXy0zQVNLbUdZMzJZTGxMeGdTQnRCNDZlc1k3OXZ5S0kxbHRvWFh4ay1LZUNudVRWZlZEMjM2XzJR?oc=5",
+            "published_date": "Mon, 15 Dec 2025 08:00:00 GMT",
+            "date": "2025-12-15",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5719,
+            "positive_score": 0.108,
+            "neutral_score": 0.892,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Wants Your Next House to be a Mini Data Center - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1FqRWdDVmttemNWNkM4cWVESEZ6SHN4cDBxSzVHVU8zTmJvNk4wb1pNUVZ4c052NlJfM3pJbEJva1Y3eWs4QTN6OTJZblhlSDE3YjBLeXBuaHhLM3ZaTmJYcWw5OFl1c0hUcnh5UVRDckpvb2l5cjlacmlLODZ1d2xpcVYwODRWc2toUGtoRzhINGV5c29Nclo3eWJGUQ?oc=5",
+            "published_date": "Thu, 07 May 2026 07:00:00 GMT",
+            "date": "2026-05-07",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "OpenAI and NVIDIA Announce Strategic Partnership to Deploy 10 Gigawatts of NVIDIA Systems - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQW5qdHA3WGJQOHlUT1pRdVBxOF9rcFI5aExZbllQdk1xQ1RWNGdnUGlyLVYwbG9MNEMzVzM0Tll1Zmk1N19DT2I0dHFJRXl5U2w5bmJHZ0p4T2pKMkdGRHU3LXVYX09ybm45a1RKU3RxcTlNVzRjdGxzVUswNXRpSzI2ZXB0R082Q3E5WWZIbE5Va2QwZ194eTF6WmNHWWxkcGdEWV9SVWE1Y3paSTl0aHFEMkhDQQ?oc=5",
+            "published_date": "Mon, 22 Sep 2025 07:00:00 GMT",
+            "date": "2025-09-22",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Meta expands Nvidia deal to use millions of AI chips in data center build-out, including standalone CPUs - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiLXZYX1ZjaTRaenZCcmpJT0FZTksxVFpNOWhYOXBHenZDUjlKLXBoTDJuOHluYzRiSWx0YVV6Slljb3NBem9CLVlJUHlTR1FIQk15ODZGRm4yaXduckZ6YW9DNTJoYkZveDFwS3Y1amFOTkRiSi1lNDYxZlQwMFXSAYQBQVVfeXFMTVBJeVBlbFhKZDhpWE56QTZ4VDFJYjlrSk50eFgtQzViYUduMHRZRmJ2amNRdjZDeVFmUnpfNE54LUhqR2ZTSWR0eXBDcE13Q2wxekszejRCTFlKSHRZWDlWZDgzb0pqZjE4QTdrd0FhZDhQSTNHWDZDMlQtNUYya1RTVkJO?oc=5",
+            "published_date": "Tue, 17 Feb 2026 08:00:00 GMT",
+            "date": "2026-02-17",
+            "sentiment": "Positive",
+            "sentiment_score": 0.296,
+            "positive_score": 0.073,
+            "neutral_score": 0.927,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Microsoft’s strategic AI datacenter planning enables seamless, large-scale NVIDIA Rubin deployments - Microsoft Azure",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0JzUW1qSzlXNnBqN284M1BySzh2bkk4REU4OEJoVTFzSmVRUkNNbHpGMEhVaWZrSHN0QXRVSnpXWk5qckxkaXZKaEFIbzlqTndFWGVqSGpvWFlVR28zaU1BUktHOUhRRmhBcnhxWmJkNTIwaFNJcW50T01FODhGNllGQzJjcW1MYmdIa25HQzZwbHF4Tm9aeHhlT21hUUdYUk5NMmlVbHhUZlVaNVRhRXJ0WVJhWXJTR2J1aTNWMUJmU0R4cGRyTk1OZ3Z4WUV4eGE0?oc=5",
+            "published_date": "Mon, 05 Jan 2026 08:00:00 GMT",
+            "date": "2026-01-05",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "You can put a data center at your house—but who really pays? - Fast Company",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEZjYWI5cm9WeEN5ZUJJUWNwcHhTSE9KWDRvclplWUlDVERQcl9NOG5qYmhDOGpIT29LT2UtaGItS0hVb00yMG43THNyQm9BV0JZTXBDSU1DQ0ZrWGZ1eHJnVkZZZU5kMWU5SXlGT2hCako0WXNZLThFSmQ4NFljeWdpQVozX0FKLUJndWVhaFNqUjg4QlhTTVN1dHdqUQ?oc=5",
+            "published_date": "Sun, 10 May 2026 07:00:00 GMT",
+            "date": "2026-05-10",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Spectrum Deploys AI Infrastructure at the Network Edge Using NVIDIA AI Grid - Charter Communications",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF8yQjdZR3ZmeTFLNzBmSzlOMS1Wd0NPcDhLUUpxcGNPYmxXLWQwT1h4VW1BZzEzdVNiaEprYVBVWDdFb2VPcXkyWjZvajQydUxSZGFXWDVkSWtJSUZzYUF2M3VRay1USXFXSDNNYzRZU19GanBlNnNaTjlwaTB5TEpNaUVmdTJNQUJJT2VUQ2VpTU8zamJOaHl2bU9IQUpoZ1FjNTVia2NHOHItblhB?oc=5",
+            "published_date": "Tue, 17 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA and United Kingdom Build Nation’s AI Infrastructure and Ecosystem to Fuel Innovation, Economic Growth and Jobs - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeDB1aTlUT0xDRjVCQ3lJWHBBaUJjMzZUbzZVa2s2R1RSQ01Gd1ItZGdHdm5xd256M1JocU9RUk91X2xJSUZlNHBnRWhaVm80aUdJbTgwWUtCN1c2YjRGdWl5SVV4eDM1VHFYRS1iN1lvdlI0LUcyX0NvN1Nkc2hFbDRuNzctNXV1cjFlZk83bEswblNabE5RYzA2bnpYR3dTYUdpVk5zU0o0ZVgxNk1xOVpfa2NDZFhzYWlrc1Azc25FRGFINERTeHNMeV9ua3dQSThsc2ZjLXVieG1LMTRzeDlHbTg?oc=5",
+            "published_date": "Tue, 16 Sep 2025 07:00:00 GMT",
+            "date": "2025-09-16",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9682,
+            "positive_score": 0.324,
+            "neutral_score": 0.676,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Scaling the AI-Ready Data Center with NVIDIA RTX PRO 4500 Blackwell Server Edition and NVIDIA vGPU 20 - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWloYmFTOUlDNzRuMFRsMXd6Z3VPazJKV2VlV1Zzb3p1WWJlRHZ3SkQ0UjR3a012VHg1QXlvWEhiRWVFUmxPQ1daOEZXdlAyZkFES2dyT0dGc0xwZTk0NjRFaHhCUTBONzYzeVRRc18zVThRSC1oeUFUZm42VVVjcE16djhZcGRReVZiRGtIT0VGdXluUVpuSmF5VkdOV1dyREZEVExXalpWMmthcW5KZndEak1CU2toV2hUdkFLT2VtOW5jWGpSRjdEdTkySmVjM1E?oc=5",
+            "published_date": "Wed, 22 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-22",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Vera Rubin POD: Seven Chips, Five Rack-Scale Systems, One AI Supercomputer | NVIDIA Technical Blog - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORy12NjAwNzdBcUo2NEF2QTI2TkF4bklBUVo3M01jeVRPaGI5LVZpd01HbDlxM3RxbWFiUkNDcXBDVXpJaE54T09rOXV2UlRMaVJJeEo4dTVCMlNMREpESzZ2dkhVN0RUT0VuVlN2dEhaTUY5dzNqSHpGdXpDd2V5OElUSUpBQkl1Z05OYVpyQjh3OFN1czRzaXZhakUzNHdPbnRINGEteGZxVUEwYnRIWXNpUQ?oc=5",
+            "published_date": "Mon, 16 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-16",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia overhauls the data center for OpenClaw era - Network World",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW5YQmJRNnRVYlNZdEZOeFNBb3QzSGJfYkRCWWRPSml1TjdfTWZpOUluWmJZWXU2UkZDOUw4ZU9leEpWV29IdHNFSTJtbldURllMOGFscXZlNEZuNE5BRFphZGQ3MVkxNWNudXAwbjQyRXRFUi1ocUpESXpwVTMtRGZSenI3QWRwWWhjcXhEeDhad3YyeTl0SFJmNDNxOTRa?oc=5",
+            "published_date": "Fri, 20 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-20",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA, South Korea Government and Industrial Giants Build AI Infrastructure and Ecosystem to Fuel Korea Innovation, Industries and Jobs - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fZFI5aEVrWnJ6REtkWlNyTGNEbzlGQWROVHp6aFZJeEF1RTJiRzNUcmltMTJQbGpLLXlmSEU5aU9TY3hVWnM4RDR2dTg5VjZyaENYaDVjUXRwdU93emtIbHBaX0lva3ExNzhGZ0t4cnFOdw?oc=5",
+            "published_date": "Thu, 30 Oct 2025 07:00:00 GMT",
+            "date": "2025-10-30",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7783,
+            "positive_score": 0.112,
+            "neutral_score": 0.888,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Why Nvidia is worth $5 trillion: Inside a $35 billion, 1 gigawatt AI data center. - Business Insider",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQck1Ea1EwaDJCcEdiYmpGdEtFMUFGb2FHcjNGeVFVUFhjdENnQ0pQVHdwbi1UNWpzNEhPRmxSMUFXZ3pXT2hha3JxY1lLTWQxMjVObUE5bnI0VDJJTzhzZFFfcl9Wck5UUkNWZmhIaUhFTXNneDlvVVI2TWgydDk1aW12MVZKMUdhd3V6WHJ4eWVyQi1QZVBuM0VrX1lxdkp2?oc=5",
+            "published_date": "Wed, 29 Oct 2025 07:00:00 GMT",
+            "date": "2025-10-29",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5719,
+            "positive_score": 0.102,
+            "neutral_score": 0.898,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia's AI Dominance: Data Center Revenue Poised for 165% Surge by 2027 - Yahoo Finance",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYk9kbVVjMzRQVklQcmY5ZkY1N0tBTWxqX0JsYUZKMFZKT1lWdUcxOVlrdXo4eVV5Qmp2Z2hfZVlEb05qZjRfR3h6ZzhzUjV0bk1iQWJnczVHaDhZdy1SRURRRjQ5aXY4R1BPeWVscUNhWUo1RHplSkxWenV1dzliQmdaMU0?oc=5",
+            "published_date": "Sat, 08 Nov 2025 08:00:00 GMT",
+            "date": "2025-11-08",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8126,
+            "positive_score": 0.231,
+            "neutral_score": 0.769,
+            "negative_score": 0.0
+        },
+        {
+            "title": "The newest AI boom pitch: Host a mini data center at your home - Ars Technica",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONFU5U3pwX21XbXg2aVg3ZWtNVU10enhGOTg0YkVRQ3FLT2NZY1JiZWRYaEZ6aTB3Sngtd2h0Ui11ZEhRN1QwUmVWN0toVjFrNERucVozUDItcU5fMlU4RWx1LVJMVmx1MnhPU1RGa2I0bFEwN1FCR0JoaHhuU1hwd3JsLVU1U1NmX0g2UEM0WUlpS05lNmxEbE9jS2xqUQ?oc=5",
+            "published_date": "Tue, 12 May 2026 07:00:00 GMT",
+            "date": "2026-05-12",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia Unleashes Rubin on the AI Data Center Market - Data Center Knowledge",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdTR2ZXlPOTRhTXZZeDliWlJDRHpSNkN0TXF2Sm5pdTR3RGNpTTQxMnlEckJ6SGpXeU1OckQ1ZF9pNkpfQk5JcldkR0hpUXBHOHN6bEtJT3VQNVZRaUVkUnhmMDh2YXNyU1NFbFBwcG5Mdlp5aEdIX3NJVmVDVXJXdUF6X00yYy05VUhHTzVWU3RmWkdUSHBaNXR6RUpnWndncmFYNVFydjN5V1FyOGZWbUJ5cklIQUNFY05z?oc=5",
+            "published_date": "Tue, 06 Jan 2026 08:00:00 GMT",
+            "date": "2026-01-06",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "‘Greetings, earthlings’: Nvidia-backed Starcloud trains first AI model in space as orbital data center race heats up - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0dqMzBsV2hyWE51aTk5bXhaN1RBeldKbDB4R0VWaGFoalJEMUZOekdmQnNoWmRuY0k2c1gza3JPUnpzNS1Hc3VXbnhFaEF0Um51dzFSUC0zTnZVLUZCaVJWQ3F3aERYdUFad3JtRGE1WWdHc0xlWlprLVp3Qk9zeHprZnNiNldHc3lEVlBRR3hUbFNRY1pwcEtoeHpneU15dzd1c1BFZlE2ZFdhcEhBNVh30gG3AUFVX3lxTE9weExybGFickkxYWZlQkM0M1R5cjBWQ05hZWRVM0dRR0pMOF9fLUtBeHEyeEhzalQwWnowS0JqeU9DOHlTeEV2YWNOaEMzSFdHbGZlVHJLY3Z5UmR3TTByTTc1c1hrTi1VNTAxUmJmNzBlQWJJSjNwbDR0WmNkYVNkTjhNdTJERHhMajV2ODBITXN0dXQteHBGTWV0MVhsM3hadjhOLVN5X3h2dnBsVFRuR3FJMnczTQ?oc=5",
+            "published_date": "Wed, 10 Dec 2025 08:00:00 GMT",
+            "date": "2025-12-10",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA GTC 2026: Live Updates on What’s Next in AI - NVIDIA Blog",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96Z211SnRyd196S3dfLWM3R1hyVy01a0RSYmNpMzgxNzVRM093ejhiTWZZN29yUnhOOFk1NmEyVERrVE43TThrNTBCMzlxMFBrSEJaa0prYw?oc=5",
+            "published_date": "Thu, 19 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-19",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "UT Eclipses 5,000 GPUs To Increase Dominance in Open-Source AI, Strengthen Nation’s Computing Power - The University of Texas at Austin",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdVJLQ3RrQWlVbjg3ZzV2emx4azZwRmpvWVNxdGROeTVPZHdRNzJEOWNpVHdqRUJJR3Q3aHZpaGNISjlZdE5iQlFYbF92MzBKZXJHSFRzNE5TREJKbFdkeGNSNnRfdTdxWmlHYV9PZ2hjelFzX2ZvZkh5Q0RoalVFVFBqb0FkeDNwRHpSbEpsbkl3UjJWVkxpcVZqWDliTDByM1VLQUp1ZUEzR2EwUzFOTWp2SEZlWnpzMHV0RUhocjd6ZnkwX2VoZDRGd2s?oc=5",
+            "published_date": "Mon, 17 Nov 2025 08:00:00 GMT",
+            "date": "2025-11-17",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9349,
+            "positive_score": 0.266,
+            "neutral_score": 0.734,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Industry Leaders Transform Enterprise Data Centers for the AI Era With NVIDIA RTX PRO Servers - NVIDIA Newsroom",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjBISTgtejlnOXVfWEJoOHVjX2FzUm1nbzljM0hGMFc0dENja1duVTFQcExiMzBkS3JYMkRZWFpvVVBKRERYMks1VjZHQUJPWV9YSVJvZ2gyRlU0YmRxakR1YWNUWTVmY2J4Rkl6SW9sYk9KdGYyX3g3M1ZrMUJnTWF4THlHb1JlalV3eFBoNFRhMkY4QkMwX2RFcE5tYWZlRG9rWTBucmRzd2d1eFFmM1NhSWo0SUVDWlJXejU3TDBUczRLTHZj?oc=5",
+            "published_date": "Tue, 26 Aug 2025 07:00:00 GMT",
+            "date": "2025-08-26",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia’s Vera CPU Will Anchor Next Phase of AI Infrastructure - Data Center Knowledge",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNk5fMTJzc003MUtVQTBmTmR3LTFKQ0RGdVc5eHRVVW15UWVZaGYzMl9KeFZWTGRjU0ZyUGxWTF9zYnJBazJRU2hIaDFWOU81TTlnWWxRUElGUzM1U3hYbF9tZmk5UkFwd05RQ1ZVbTRZbERIdWp6Q2k2bmtDdGI2YnJSbFBWVHNFczd2eFBVWWdGaXlwemVpeWJmbWdRaUJCb3Z0ZDM1VVNJbDJwY2tWTHZGR3hFZw?oc=5",
+            "published_date": "Tue, 17 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-17",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Scaling Token Factory Revenue and AI Efficiency by Maximizing Performance per Watt | NVIDIA Technical Blog - NVIDIA Developer",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDFyZFJrVkoxUVVwd0dBZ09fUTE4LXh0SDJVbURuTHhuSGk2d1c3bHliRzZfclZYQlVua0JFblAzNnJZR2dRYjJvYmwzd04tcElCcFl4N1pHR09PeGN1a2lJT0g4bTNIYUNDaUtsQ1lKOFoyY2g5aWZyOE9zRndzaDlDLW1WNGw5ZWpZUVo1aUlVeGFxcmh5UnhwNm1rcTZ3R3prSHhwUk1yb3g0TWM4SkRVc24xT0Iw?oc=5",
+            "published_date": "Wed, 25 Mar 2026 07:00:00 GMT",
+            "date": "2026-03-25",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7579,
+            "positive_score": 0.124,
+            "neutral_score": 0.876,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia's once-tight bond with gamers is cracking over AI - CNBC",
+            "source": "News RSS",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNM2tXTnZfQ0tESnZlOTVmNHVBUkVpMHFkY3dwVFRIVnNEVXlJWTFoakt4M0xnLUFoMFVwOXlUWUNQU29YZVA5Yk5taW9UOUFmeXJiUFp5eS1TU0tFWFh5dEJ1T1hVVEZJejhMeDF3VkI3azUzeFZpbjI0VHVURVHSAYQBQVVfeXFMTmhLc3FwX2FoMVA4NXVzTHJWX3lKUTJ1emd6YXVUX1NFOGN4MjVUWXRtWm1JWHdic3dsclFiQTJ0THNsUEh4SnAwZmVHeE9UeTlEWlpzbElUSkFLM1FSMWRrazBqdk5vX09kMnhKd3dJd2dTRTI3X1pMcGVLVGl6alRSeWlL?oc=5",
+            "published_date": "Sat, 18 Apr 2026 07:00:00 GMT",
+            "date": "2026-04-18",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Powers Over 400 of the World’s 500 Fastest Supercomputers",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/top500-green500-supercomputers-isc-2026/",
+            "published_date": "Tue, 23 Jun 2026 09:00:38 GMT",
+            "date": "2026-06-23",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6597,
+            "positive_score": 0.081,
+            "neutral_score": 0.919,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Brings Trusted, 24/7 AI Agents to Telecom Operations",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/telecom-ai-agents-dtw-ignite-2026/",
+            "published_date": "Tue, 23 Jun 2026 06:00:09 GMT",
+            "date": "2026-06-23",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8957,
+            "positive_score": 0.154,
+            "neutral_score": 0.819,
+            "negative_score": 0.026
+        },
+        {
+            "title": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/nairr-scientific-research-ai-infrastructure/",
+            "published_date": "Mon, 22 Jun 2026 13:00:38 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8402,
+            "positive_score": 0.107,
+            "neutral_score": 0.893,
+            "negative_score": 0.0
+        },
+        {
+            "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/ai-for-science-software-cuda/",
+            "published_date": "Mon, 22 Jun 2026 13:00:20 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.296,
+            "positive_score": 0.038,
+            "neutral_score": 0.962,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Vera CPU Opens the Way for Agentic Scientific AI at Los Alamos National Laboratory",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/",
+            "published_date": "Mon, 22 Jun 2026 13:00:20 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.25,
+            "positive_score": 0.023,
+            "neutral_score": 0.977,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Eco Wave Power Turns Waves Into Watts With NVIDIA AI Infrastructure and Digital Twins",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/eco-wave-power-ai-digital-twins/",
+            "published_date": "Mon, 22 Jun 2026 13:00:13 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.5574,
+            "positive_score": 0.079,
+            "neutral_score": 0.882,
+            "negative_score": 0.039
+        },
+        {
+            "title": "At ISC, JUPITER Shows What Exascale Science Looks Like",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/jupiter-exascale-supercomputing-science/",
+            "published_date": "Mon, 22 Jun 2026 13:00:00 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7783,
+            "positive_score": 0.099,
+            "neutral_score": 0.901,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Vera Rubin Delivers World-Class Supercomputers for Science",
+            "source": "Company Press Release",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-vera-rubin-delivers-world-class-supercomputers-for-science",
+            "published_date": "Mon, 22 Jun 2026 13:00:00 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Europe Unveils a Record 35 New NVIDIA AI Supercomputers",
+            "source": "Company Press Release",
+            "url": "https://nvidianews.nvidia.com/news/europe-unveils-a-record-35-new-nvidia-ai-supercomputers",
+            "published_date": "Mon, 22 Jun 2026 13:00:00 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.3818,
+            "positive_score": 0.044,
+            "neutral_score": 0.956,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Announces Halos for Robotics, the Industry’s First Full-Stack Safety System for Physical AI",
+            "source": "Company Press Release",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-halos-for-robotics-the-industrys-first-full-stack-safety-system-for-physical-ai",
+            "published_date": "Mon, 22 Jun 2026 13:00:00 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9042,
+            "positive_score": 0.216,
+            "neutral_score": 0.784,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Hotter Than a Hot Tub: The 45°C Breakthrough to Cool AI’s Biggest Machines",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/liquid-cooling-ai-factories/",
+            "published_date": "Mon, 22 Jun 2026 05:00:00 GMT",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8742,
+            "positive_score": 0.135,
+            "neutral_score": 0.865,
+            "negative_score": 0.0
+        },
+        {
+            "title": "How FERC’s Large-Load Interconnection Actions Help Address Grid Stress, Improve Affordability",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/ferc-large-load-interconnection/",
+            "published_date": "Thu, 18 Jun 2026 20:00:27 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.886,
+            "positive_score": 0.194,
+            "neutral_score": 0.745,
+            "negative_score": 0.06
+        },
+        {
+            "title": "At Cannes Lions, NVIDIA Partners Reshape Advertising and Marketing With AI",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/nvidia-ai-marketing-advertising-cannes-lions/",
+            "published_date": "Thu, 18 Jun 2026 13:00:43 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6124,
+            "positive_score": 0.08,
+            "neutral_score": 0.9,
+            "negative_score": 0.019
+        },
+        {
+            "title": "France Advances Europe’s AI Future With NVIDIA Technologies",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/france-advances-europes-ai-future/",
+            "published_date": "Thu, 18 Jun 2026 06:00:59 GMT",
+            "date": "2026-06-18",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Hands Free, AIs Forward: NVIDIA XR AI Brings Agents to AR Glasses",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/nvidia-xr-ai/",
+            "published_date": "Tue, 16 Jun 2026 22:30:41 GMT",
+            "date": "2026-06-16",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8402,
+            "positive_score": 0.167,
+            "neutral_score": 0.833,
+            "negative_score": 0.0
+        },
+        {
+            "title": "HPE AI Factory With NVIDIA Expands for the Era of Agents",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/hpe-ai-factory-agentic-enterprise/",
+            "published_date": "Tue, 16 Jun 2026 16:30:27 GMT",
+            "date": "2026-06-16",
+            "sentiment": "Positive",
+            "sentiment_score": 0.2023,
+            "positive_score": 0.036,
+            "neutral_score": 0.964,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Fastest, Largest, Strongest: NVIDIA Blackwell Sweeps MLPerf Training 6.0",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/blackwell-mlperf-training-6-0/",
+            "published_date": "Tue, 16 Jun 2026 15:00:36 GMT",
+            "date": "2026-06-16",
+            "sentiment": "Positive",
+            "sentiment_score": 0.836,
+            "positive_score": 0.111,
+            "neutral_score": 0.889,
+            "negative_score": 0.0
+        },
+        {
+            "title": "NVIDIA Blackwell Leads on First Agentic AI Infrastructure Benchmark",
+            "source": "Company Press Release",
+            "url": "https://blogs.nvidia.com/blog/nvidia-blackwell-agentperf-artificial-analysis/",
+            "published_date": "Fri, 12 Jun 2026 21:00:08 GMT",
+            "date": "2026-06-12",
+            "sentiment": "Positive",
+            "sentiment_score": 0.3818,
+            "positive_score": 0.034,
+            "neutral_score": 0.966,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia says its AI data center design runs hotter to use a lot less water",
+            "source": "Industry RSS",
+            "url": "https://www.theverge.com/tech/954139/nvidia-data-centers-rubin-liquid-cooling",
+            "published_date": "2026-06-22T19:24:32-04:00",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6486,
+            "positive_score": 0.059,
+            "neutral_score": 0.941,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Microsoft and Chevron plan one of the largest gas-powered data center projects in US",
+            "source": "Industry RSS",
+            "url": "https://techcrunch.com/2026/06/22/microsoft-and-chevron-plan-one-of-the-largest-gas-powered-data-center-projects-in-us/",
+            "published_date": "Mon, 22 Jun 2026 20:37:19 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.6908,
+            "positive_score": 0.106,
+            "neutral_score": 0.894,
+            "negative_score": 0.0
+        },
+        {
+            "title": "AI chipmaker Groq confirms $650M raise, re-staffs after Nvidia’s $20B not-acqui-hire deal",
+            "source": "Industry RSS",
+            "url": "https://techcrunch.com/2026/06/22/ai-chipmaker-groq-confirms-650m-raise-re-staffs-after-nvidias-20b-not-acqui-hire-deal/",
+            "published_date": "Mon, 22 Jun 2026 20:13:58 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Neutral",
+            "sentiment_score": 0.0,
+            "positive_score": 0.0,
+            "neutral_score": 1.0,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Nvidia wants to cut data center water use, but that’s not the same as fixing AI’s water problem",
+            "source": "Industry RSS",
+            "url": "https://techcrunch.com/2026/06/22/nvidia-wants-to-cut-data-center-water-use-but-thats-not-the-same-as-fixing-ais-water-problem/",
+            "published_date": "Mon, 22 Jun 2026 20:08:15 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Negative",
+            "sentiment_score": -0.9201,
+            "positive_score": 0.0,
+            "neutral_score": 0.81,
+            "negative_score": 0.19
+        },
+        {
+            "title": "SpaceX inks compute deal with Reflection AI, an open source AI lab",
+            "source": "Industry RSS",
+            "url": "https://techcrunch.com/2026/06/22/spacex-inks-compute-deal-with-reflection-ai-an-open-source-ai-lab/",
+            "published_date": "Mon, 22 Jun 2026 16:51:29 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.3612,
+            "positive_score": 0.047,
+            "neutral_score": 0.93,
+            "negative_score": 0.023
+        },
+        {
+            "title": "Astonishing Prime Day RTX 5090 PC deal is cheaper than buying the GPU and RAM alone — 25% off the Corsair Vengeance i7500 with fast 14900KF, 64GB of RAM",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/desktops/gaming-pcs/astonishing-prime-day-rtx-5090-pc-deal-is-cheaper-than-buying-the-gpu-and-ram-alone-25-percent-off-the-corsair-vengeance-i7500-with-fast-14900kf-64gb-of-ram",
+            "published_date": "Tue, 23 Jun 2026 08:28:03 +0000",
+            "date": "2026-06-23",
+            "sentiment": "Negative",
+            "sentiment_score": -0.4588,
+            "positive_score": 0.0,
+            "neutral_score": 0.945,
+            "negative_score": 0.055
+        },
+        {
+            "title": "Arm servers capture over 45% of data center market revenue — GPU clusters and high-end AI infrastructure fuel a tectonic shift away from x86",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/desktops/servers/arm-servers-capture-over-45-percent-of-data-center-market-revenue-gpu-clusters-and-high-end-ai-infrastructure-fuel-a-tectonic-shift-away-from-x86",
+            "published_date": "Mon, 22 Jun 2026 20:34:17 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.7964,
+            "positive_score": 0.101,
+            "neutral_score": 0.899,
+            "negative_score": 0.0
+        },
+        {
+            "title": "AMD brings official FSR 4.1 support to RX 7000 series GPUs — INT8 model now available in 300+ games, RDNA 3 APUs also getting FSR 4.1 soon",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amd-brings-official-fsr-4-1-support-to-rx-7000-series-gpus-int8-model-now-available-in-300-games-rdna-3-apus-also-getting-fsr-4-1-soon",
+            "published_date": "Mon, 22 Jun 2026 16:55:30 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8885,
+            "positive_score": 0.128,
+            "neutral_score": 0.872,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Quake changed gaming forever 30 years ago today — seminal title established online multiplayer culture and made 3D graphics accelerators essential PC components",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/video-games/pc-gaming/quake-changed-gaming-forever-30-years-ago-today-seminal-title-established-online-multiplayer-culture-and-made-3d-graphics-accelerators-essential-pc-components",
+            "published_date": "Mon, 22 Jun 2026 13:53:11 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.25,
+            "positive_score": 0.047,
+            "neutral_score": 0.927,
+            "negative_score": 0.026
+        },
+        {
+            "title": "Best Amazon Prime Day tech deals live — PC hardware deals on GPUs, CPUs, SSDs, and more",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/live/news/amazon-prime-day-2026",
+            "published_date": "Mon, 22 Jun 2026 06:11:33 +0000",
+            "date": "2026-06-22",
+            "sentiment": "Positive",
+            "sentiment_score": 0.9556,
+            "positive_score": 0.322,
+            "neutral_score": 0.678,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Ingenious modder converts countertop ice machine into an RTX 3060 GPU cooler with a beer fridge thermostat — mod reduces temps by up to 62% in games, Cyberpunk 2077 runs at 22°C",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/pc-components/gpus/ingenious-modder-converts-countertop-ice-machine-into-an-rtx-3060-gpu-cooler-with-a-beer-fridge-thermostat-mod-reduces-temps-by-up-to-62-percent-in-games-cyberpunk-2077-runs-at-22-c",
+            "published_date": "Sun, 21 Jun 2026 14:40:14 +0000",
+            "date": "2026-06-21",
+            "sentiment": "Positive",
+            "sentiment_score": 0.8074,
+            "positive_score": 0.083,
+            "neutral_score": 0.917,
+            "negative_score": 0.0
+        },
+        {
+            "title": "Open-source Vulkan driver NVK gains experimental DLSS support — bringing Nvidia’s upscaling tech to Linux via imported CUDA binaries",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-nvidia-vulkan-driver-nvk-gains-experimental-dlss-support-by-importing-pre-baked-cuda-binaries",
+            "published_date": "Sun, 21 Jun 2026 14:27:19 +0000",
+            "date": "2026-06-21",
+            "sentiment": "Positive",
+            "sentiment_score": 0.926,
+            "positive_score": 0.244,
+            "neutral_score": 0.756,
+            "negative_score": 0.0
+        },
+        {
+            "title": "China unifies tech sector to build grid-free orbiting satellite AI data centers, challenging Elon Musk's SpaceX — Beijing's forced chip and satellite alliance announced a week before Musk’s AI1 reveal",
+            "source": "Industry RSS",
+            "url": "https://www.tomshardware.com/tech-industry/data-centers/china-unifies-tech-sector-to-build-grid-free-orbiting-satellite-ai-data-centers-challenging-elon-musks-spacex-beijings-forced-chip-and-satellite-alliance-announced-a-week-before-musks-ai1-reveal",
+            "published_date": "Sat, 20 Jun 2026 14:53:42 +0000",
+            "date": "2026-06-20",
+            "sentiment": "Negative",
+            "sentiment_score": -0.296,
+            "positive_score": 0.062,
+            "neutral_score": 0.874,
+            "negative_score": 0.064
+        }
+    ]
+}

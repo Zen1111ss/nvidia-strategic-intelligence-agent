@@ -1,0 +1,12 @@
+requests
+feedparser
+beautifulsoup4
+python-dotenv
+pandas
+streamlit
+plotly
+chromadb
+sentence-transformers
+scikit-learn
+vaderSentiment
+ollama

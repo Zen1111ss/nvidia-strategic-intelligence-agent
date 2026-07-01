@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+nlp_project/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model files
+*.gguf
+
+# Chroma database
+data/chromadb/
+
+# HuggingFace cache
+.cache/
+
+# Logs
+*.log
+
+# Temporary
+temp/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

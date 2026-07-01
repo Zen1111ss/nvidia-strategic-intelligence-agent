@@ -1,0 +1,287 @@
+[
+    {
+        "title": "Google Is Using Nvidia’s Playbook to Build a Rival AI Chip Business - WSJ",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Google Is Using Nvidia’s Playbook to Build a Rival AI Chip Business - WSJ",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmFaN3pTeVAxSml4aXpYZlZMdi1tTGtkU3JncjZUR2h2a196eklrVWt1cklqTkh2bWh2VmNMZlgtTTlmZFFqS05rMlF1WG1mYnA4eVg3SGJDQWlDNVdnRDhQZ3dtd3FCMlZPckExSUVKRS1XU1JoQ1Awc3lxYkJkYkZodmJwM1NlcTJONnRHWjF3NmpBM2RFRUs5UkVROGdpd1hac2VR?oc=5",
+                "text_excerpt": "Google Is Using Nvidia’s Playbook to Build a Rival AI Chip Business - WSJ. Google Is Using Nvidia’s Playbook to Build a Rival AI Chip Business WSJ"
+            }
+        ]
+    },
+    {
+        "title": "Amazon hopes to challenge Nvidia more directly by selling its AI chips - TechCrunch",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.5,
+        "evidence": [
+            {
+                "title": "Amazon hopes to challenge Nvidia more directly by selling its AI chips - TechCrunch",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzZoSDM3a1Q1QVlyNzN4YWFrX3Z0V0JTTlFSaTRpdVdFVHhnVU5xaXNudURJRG51Q0drbVlvNkNFTnM0R3BsR0xVZEw3WkRzMW1pcjNlTTQ2WGdVblhMYzNMeGNITnA0ZFNoTEs5RS1HZDFBTXJvZWVTeVZTajZ0MGRuSXhNN2N5bm5qcUM2UC0zU1RTQ0NhR2RfUXNrSjVoSFJGTWtGTk8?oc=5",
+                "text_excerpt": "Amazon hopes to challenge Nvidia more directly by selling its AI chips - TechCrunch. Amazon hopes to challenge Nvidia more directly by selling its AI chips TechCrunch"
+            }
+        ]
+    },
+    {
+        "title": "Nvidia Stock Falls On Concerns Of Backdoor AI Chip Sales To China - Investor's Business Daily",
+        "risk_category": "Public sentiment risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Nvidia Stock Falls On Concerns Of Backdoor AI Chip Sales To China - Investor's Business Daily",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeVJwd292MU1RQmlaa1dvYWdpeVJVSS1ZOVA4WVpDdmVFSFhVRjBLNUZfTTUyOVJEcjdQT2FzOWJfb0NmTjQyLWF4YzBjUl9xQTZwNkJnUU15a04taWhfcm5sS21vd0wzWl9odmJKcjI3YTBEZzI4MjFVV3NlRVQyLWpmVW0xV0diMTVkUA?oc=5",
+                "text_excerpt": "Nvidia Stock Falls On Concerns Of Backdoor AI Chip Sales To China - Investor's Business Daily. Nvidia Stock Falls On Concerns Of Backdoor AI Chip Sales To China Investor's Business Daily"
+            }
+        ]
+    },
+    {
+        "title": "Amazon's $50 Billion AI Chip Business: A Significant Threat to Nvidia? - Yahoo Finance",
+        "risk_category": "Strategic risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Amazon's $50 Billion AI Chip Business: A Significant Threat to Nvidia? - Yahoo Finance",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWdfOVlxYlVsV05kZ21iMzV0Nzh5RmgxLWw4Z0tIS3ZiWUdMMC1QYmZ6ejk1NDl0Uk1PWXF4UFl3RG5NMDkydF9JQUMwRUhrOTV0RldsQXM5YmZoUXBpMXdIb0hQeEtCcDJoQUhjT1FQR2ZyTmtLUHdVZGV0NDBxQTZBSVpDOVF4aUdSS3h4QzNsSjZsc3ROUUhFbw?oc=5",
+                "text_excerpt": "Amazon's $50 Billion AI Chip Business: A Significant Threat to Nvidia? - Yahoo Finance. Amazon's $50 Billion AI Chip Business: A Significant Threat to Nvidia? Yahoo Finance"
+            }
+        ]
+    },
+    {
+        "title": "Hidden beneath AI chips, Chinese-made circuit boards raise national security concerns in U.S. - CNBC",
+        "risk_category": "Public sentiment risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Hidden beneath AI chips, Chinese-made circuit boards raise national security concerns in U.S. - CNBC",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFR2UGhUQlljYmtFMlJJd2lETUZBZWJkSVd5TTRjZWVNX214cWNvR25nd19DclVscjczTTVGU082NFc0T1V2RjJEMVlvR2NaSUhlNmd3VGhJc0hKbHNTcFZkLWk3Y0hpUFZkSnF0RnduaGVoYkRJNXd6a1dEMUwwV3YwUlVseWdvT0FfTngxdGVzc05NaTU2V2dFREdBSkNqVHBHejN30gGrAUFVX3lxTE9ueTNVOTFQcHkwN24zTmNtUnlBSkZPVXVTd1FCZGlmT2hBUVlEYTBFNmdkTGlGeVRBQUV1bVBQYkg4SjlKX28yNHVMU2lscUd6YloyLTZCNWVTNk5nRnRyVWRBUkxTTmlvU3JSXzgwRExoVWpXTGVZX1llN0w5LUdwakgyTnZkYmJGZGMzMXdXc1ZDbkJEa0c2YmltTEFoZ3llcVg2SG1VNm1qSQ?oc=5",
+                "text_excerpt": "Hidden beneath AI chips, Chinese-made circuit boards raise national security concerns in U.S. - CNBC. Hidden beneath AI chips, Chinese-made circuit boards raise national security concerns in U.S. CNBC"
+            }
+        ]
+    },
+    {
+        "title": "Dow Jones Top Company Headlines at 3 AM ET: Google Is Using Nvidia's Playbook to Build a Rival AI Chip Business | Why ... - 富途牛牛",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Dow Jones Top Company Headlines at 3 AM ET: Google Is Using Nvidia's Playbook to Build a Rival AI Chip Business | Why ... - 富途牛牛",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWElSVV92S1dERHQ5X0FYdGdvMjJOVTN3OVJBek1pdDBSQW1iT1pnalM2STA3ZnJJdlhvaV9IYTJZNTZoT2M4TWc0N2dKMzlJT1J4d1pSMUtoOTd5TXlaVVByczZpUHFQWG1FNUdoSmFzS3BCX0pBT1RQZjJVMXRMRnJzaGZWSEJ6N1RQT2QwQ09tU2Ny?oc=5",
+                "text_excerpt": "Dow Jones Top Company Headlines at 3 AM ET: Google Is Using Nvidia's Playbook to Build a Rival AI Chip Business | Why ... - 富途牛牛. Dow Jones Top Company Headlines at 3 AM ET: Google Is Using Nvidia's Playbook to Build a Rival AI Chip Business | Why ... 富途牛牛"
+            }
+        ]
+    },
+    {
+        "title": "Amazon’s $50 Billion Chip Secret: Why It Could Become Nvidia’s Biggest AI Rival - 24/7 Wall St.",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Amazon’s $50 Billion Chip Secret: Why It Could Become Nvidia’s Biggest AI Rival - 24/7 Wall St.",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEoxanh1M1BiQzBBVjkxcDNneHREUDJteE96Z3FOU1dkYmxuX3NrWkpvR0lmNlBqSXVmSmNoV2t1WVNGdG55d2c0Z1RpN2pQc1BQdk0xZ3hzMG1aUjZySG51ZWFfam9QVmF1NXZRTDNGSWhtSGg5VTJtVnNNdFFJSm1FUkJISFJsZ2loVmdTTy1nUUkwaWJkYV9iNXhjTG9BOHNPeHBuVHpBelRsY3VBalROaVBGZUlxcmYw?oc=5",
+                "text_excerpt": "Amazon’s $50 Billion Chip Secret: Why It Could Become Nvidia’s Biggest AI Rival - 24/7 Wall St.. Amazon’s $50 Billion Chip Secret: Why It Could Become Nvidia’s Biggest AI Rival 24/7 Wall St."
+            }
+        ]
+    },
+    {
+        "title": "Nvidia AI chip rivals attract record funding as competition heats up - CNBC",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.98,
+        "evidence": [
+            {
+                "title": "Nvidia AI chip rivals attract record funding as competition heats up - CNBC",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeW45eTV5OE53ZnBNbU5tTFNzM1FCb3phNDVVVFR2enhBbHEyMEgyOFZlbDB1cjhWMlk1S2hqNjJvQWg5OWxacGZkNjdQQkltX3NBTEQ1aDJyelBtV2JrNUgybGxNZVU1WXhULW5IbTNMcW9Ud2VCanNwWGpTUGFVRjFMQzVHbGFvZVHSAY8BQVVfeXFMTVMwRVRwUHczVzhVYTdvMUhaMjVrdEJZVU5INGh0TlBvd0dNRl9ONVd5cjZqbXlXSzdRMzN3QlZqUldTbTFMb082YlhLbnZLbVdBNmhSWkJVWVFFbkVVX3I3UkhaVG1URWxYb2ZHUXIxMVBfbWRNM0p5c0hPWWtMbTA4YjhxWmJRVWZFQnhwMDg?oc=5",
+                "text_excerpt": "Nvidia AI chip rivals attract record funding as competition heats up - CNBC. Nvidia AI chip rivals attract record funding as competition heats up CNBC"
+            }
+        ]
+    },
+    {
+        "title": "Nvidia faces its biggest threat yet as tech giants build their own AI chips - Los Angeles Times",
+        "risk_category": "Strategic risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Nvidia faces its biggest threat yet as tech giants build their own AI chips - Los Angeles Times",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd3ZKdnFMeXNodklIVEpQM1VyZzZheVpEZ3ZmUEdlSWdoeUZnaFBpTHBVbXhIUk9EY29ab3hHT192TFR5NXZ4S3VoaldYWXVQWW5Zb2t4SHAtTnFTSFljREZyczAzWE1MYnI2WnZxZmw1OHQ0X0tWb0MwN0ZHTF9sTDBxcTRSYVdjZHlvcHkzTWM1YTl4TDBNVmVwaGJOTElQaERLQ256djc4dk5WS1AwWGY4REwyVWc3VEttTC1iS1dBVWs?oc=5",
+                "text_excerpt": "Nvidia faces its biggest threat yet as tech giants build their own AI chips - Los Angeles Times. Nvidia faces its biggest threat yet as tech giants build their own AI chips Los Angeles Times"
+            }
+        ]
+    },
+    {
+        "title": "Nvidia Is Buying the Chip Supply Chain - WSJ",
+        "risk_category": "Supply chain risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Nvidia Is Buying the Chip Supply Chain - WSJ",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlZXV6cFd6aVpuTi0zaUhVQWhZSkE3X2lBVnl5UUhBWmJ2Q280OHRTcmhGdnl0ODBvZEUtYm5keWRLM3A3VTcwLVY2YUl4M2R1NGJkSkxvb3hqcWtaVGdlWk5lWGJpMDFNNGJ4ZkwzOG16QkJuRV8wQXFaSV8?oc=5",
+                "text_excerpt": "Nvidia Is Buying the Chip Supply Chain - WSJ. Nvidia Is Buying the Chip Supply Chain WSJ"
+            }
+        ]
+    },
+    {
+        "title": "Chip giant Nvidia defies AI concerns with record $215bn revenue - BBC",
+        "risk_category": "Public sentiment risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Chip giant Nvidia defies AI concerns with record $215bn revenue - BBC",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbUlfX0JJRlBLcXdrd2J4djdZY21TY181ZXlVYV9ENDNwZFdRS2VQS3NtSjJVZjltRHZ0UGVEOVR5cGw5LWtaeXQwWUxhanZFeHdIdWh2WUR0dw?oc=5",
+                "text_excerpt": "Chip giant Nvidia defies AI concerns with record $215bn revenue - BBC. Chip giant Nvidia defies AI concerns with record $215bn revenue BBC"
+            }
+        ]
+    },
+    {
+        "title": "Google announces 2 AI chips as competition with Nvidia heats up - Yahoo Finance",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Google announces 2 AI chips as competition with Nvidia heats up - Yahoo Finance",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY1NtODR4MGotWFUyV1FLUU5FOXNNSFkyLUE4TF9DT2Z4dGl2OElUOVNXNVo5Y0FLclpEZ2xMTVdYQzJfaHdlRVVQd0tyR0xzRWFZYXR3VXJrZHM5VE9MLTZlbEtLMld0TnI0SjlORW5pOUw3TDgwTUMwNTZQbTJmQU9jZmJqM1A5NUljNXNtT0NLYVBVNW1fSjVWZTNSMTVZbVg1VEk3Q19Tb0ZNVXE0Q08tbC1WSExSRDRMcjJ2N0thcjYxcWhfSkUyaw?oc=5",
+                "text_excerpt": "Google announces 2 AI chips as competition with Nvidia heats up - Yahoo Finance. Google announces 2 AI chips as competition with Nvidia heats up Yahoo Finance"
+            }
+        ]
+    },
+    {
+        "title": "Nvidia to provide 1 gigawatt of AI chips, make 'significant investment' in OpenAI rival Thinking Machines Labs - Yahoo Finance",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Nvidia to provide 1 gigawatt of AI chips, make 'significant investment' in OpenAI rival Thinking Machines Labs - Yahoo Finance",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1c1V0lGRHBOcVNrYjczT0lBZkRBQmIySFF0Ul9zbWRZeFg3MGJjak9pWmRwVXZPa0twNDItSVl0alBHeExDVEVaaEh0R0EyQmR3RFBZNjBlNC1KYi1OdzkwaFAzbEE0MXM5Rm5wR3Y0UlN2eVdGcHhJeEg5ZFNBVG1zblJNVThWUURpZGhtUlUzMk1mZ2Flcl9nUkY0NkFKbW9fZkowTVdHUlF0REZIUXhucTkwdDdnbDUySEVhOUZZb0xBUFdHa2hoQWVZNzNTNTZUWFp2YW9wN1NrZlZQVkptb1B6TFcy?oc=5",
+                "text_excerpt": "Nvidia to provide 1 gigawatt of AI chips, make 'significant investment' in OpenAI rival Thinking Machines Labs - Yahoo Finance. Nvidia to provide 1 gigawatt of AI chips, make 'significant investment' in OpenAI rival Thinking Machines Labs Yahoo Finance"
+            }
+        ]
+    },
+    {
+        "title": "Meet the Biggest Threat to Nvidia in AI Chips. It's Not AMD, Intel, or Broadcom. - The Motley Fool",
+        "risk_category": "Strategic risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Meet the Biggest Threat to Nvidia in AI Chips. It's Not AMD, Intel, or Broadcom. - The Motley Fool",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEF0ckF6V1FLaE0zSDNYV0o2bDdmTElOTURvaEgxM0NUX25ZSVVmOTVtME4tNVp6Z1Y4RmFwZFVtdlRFel95ZnpUVmhWMGxKVklvbDBJdGNvX1ZOR1dNN0xWVzVGdE9NZmxCaDhlSTRfMkFxbFpZYkZhR3V3dTBhWktqLXdoblZfRkt4WG1JcjVjdXJP?oc=5",
+                "text_excerpt": "Meet the Biggest Threat to Nvidia in AI Chips. It's Not AMD, Intel, or Broadcom. - The Motley Fool. Meet the Biggest Threat to Nvidia in AI Chips. It's Not AMD, Intel, or Broadcom. The Motley Fool"
+            }
+        ]
+    },
+    {
+        "title": "Top 25+ AI Chip Makers: NVIDIA & Its Competitors - AIMultiple",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Top 25+ AI Chip Makers: NVIDIA & Its Competitors - AIMultiple",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UYlQtNjVDT09maWxpR0pGbEU0MGxYaDdad1VzYnp6cXBTcjc4RlY0TXJ0SVVvb0NTU19DdkVCbFFOVjk1MUNmdUg4UjhEdw?oc=5",
+                "text_excerpt": "Top 25+ AI Chip Makers: NVIDIA & Its Competitors - AIMultiple. Top 25+ AI Chip Makers: NVIDIA & Its Competitors AIMultiple"
+            }
+        ]
+    },
+    {
+        "title": "Nvidia stock slips as investors weigh rising competition from Google and Amazon - Yahoo Finance",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Nvidia stock slips as investors weigh rising competition from Google and Amazon - Yahoo Finance",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZzA3Q0RKbElHbUZndXllM0lzejJfNG1FVFg4R2hZNjVnTWlScGNwanRERUdpS1pWVEoxdExPMnpLemI3UVVINFBpeld2QUZBeFFGV1R0MXFJb3A0OERUU2gta1FUNEU5MklHeEl5SzhWWWpoOS1kY1ZQalJkWTBYdlJqNmYybEMyTjAxTzRVRm9yREtFODNlQzd3ZzFTTEs2TVRMS25PZ09ldHIxak5aaEpGQXpmV0lpNlR1QVBwQURsRGlWUjdMcUswVjQyQ2ZYUnc?oc=5",
+                "text_excerpt": "Nvidia stock slips as investors weigh rising competition from Google and Amazon - Yahoo Finance. Nvidia stock slips as investors weigh rising competition from Google and Amazon Yahoo Finance"
+            }
+        ]
+    },
+    {
+        "title": "Nvidia rival tells CNBC it's seeking at least $100 million in funding as European AI chip market booms - CNBC",
+        "risk_category": "Competitive threat",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "High",
+        "confidence_score": 0.74,
+        "evidence": [
+            {
+                "title": "Nvidia rival tells CNBC it's seeking at least $100 million in funding as European AI chip market booms - CNBC",
+                "source": "News RSS",
+                "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeG9yWHNfUVZJUW9Rd19PbnE5elVSXzY2WFhvd2ZWYTRlN1k5QUlLRmk5XzNyOEhfYjFwazRVSXVBTEE1R2ZQZHNtTVhDTmwxZjkyMmU1bzRsSnY0a3diOTUtSFJMeGNENkpXd0U1N3dLU1dmc002NGtnTUFuaV8yYUM0bndFR3I5U2lOY2JB0gGTAUFVX3lxTE9SU0hXMzN2YVpuVXRLajdsWF9faFdRS2tvMllhTXE2U2hzZkNNU1JtNEFCTFhWdm1wQllQM1VqVGZtRkVpdHJSZnI4d2txSUx6bHR0U3pYRTc1cVBhbVZkS2lOMDc3TWJmdDF6WkpWM3ZEMG9uTGJyVjh5azlOY0d4TFFnUl9uN2N6T2tCVkItQi1Jaw?oc=5",
+                "text_excerpt": "Nvidia rival tells CNBC it's seeking at least $100 million in funding as European AI chip market booms - CNBC. Nvidia rival tells CNBC it's seeking at least $100 million in funding as European AI chip market booms CNBC"
+            }
+        ]
+    },
+    {
+        "title": "How FERC’s Large-Load Interconnection Actions Help Address Grid Stress, Improve Affordability",
+        "risk_category": "Regulatory risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.58,
+        "evidence": [
+            {
+                "title": "How FERC’s Large-Load Interconnection Actions Help Address Grid Stress, Improve Affordability",
+                "source": "Company Press Release",
+                "url": "https://blogs.nvidia.com/blog/ferc-large-load-interconnection/",
+                "text_excerpt": "How FERC’s Large-Load Interconnection Actions Help Address Grid Stress, Improve Affordability. In a consequential grid infrastructure decision, the Federal Energy Regulatory Commission (FERC) today issued a major milestone on large-load interconnection impacting how those building AI factories, semiconductor fabrication support systems and advanced"
+            }
+        ]
+    },
+    {
+        "title": "Nvidia says its AI data center design runs hotter to use a lot less water",
+        "risk_category": "Public sentiment risk",
+        "description": "This document indicates a possible strategic risk for the company.",
+        "severity_level": "Medium",
+        "confidence_score": 0.58,
+        "evidence": [
+            {
+                "title": "Nvidia says its AI data center design runs hotter to use a lot less water",
+                "source": "Industry RSS",
+                "url": "https://www.theverge.com/tech/954139/nvidia-data-centers-rubin-liquid-cooling",
+                "text_excerpt": "Nvidia says its AI data center design runs hotter to use a lot less water. Public pushback against data centers has emphasized their water and energy consumption, and now Nvidia is highlighting its claim that the Rubin generation reference design for a fully liquid-cooled data center has \"eliminated massive amounts of power usage and pretty much al"
+            }
+        ]
+    }
+]
